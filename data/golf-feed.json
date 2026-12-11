@@ -1,46 +1,186 @@
 {
-  "generatedAt": "2026-12-10T04:15:42.637Z",
+  "generatedAt": "2026-12-11T06:37:52.569Z",
   "youtubeEnabled": true,
   "items": [
     {
       "type": "video",
       "category": "Tips & Tricks",
-      "title": "Louis Oosthuizen Golf Swing Analysis Backswing and Clubface Control",
-      "summary": "Louis Oosthuizen demonstrating one of my favorite positions at the top of the backswing. Watch the relationship between his ...",
-      "source": "Chance S",
-      "url": "https://www.youtube.com/watch?v=m6mSAR4WGe0",
-      "publishedAt": "2026-12-10T03:41:14.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/m6mSAR4WGe0/hqdefault.jpg"
+      "title": "Master the Cut Shot With Precision | Rory McIlroy Golf Tips 🏌️‍♂️",
+      "summary": "Ever wondered how Rory McIlroy hits such a controlled cut? Watch closely to see how he executes this shot with total precision ...",
+      "source": "SwingPlanePerfector",
+      "url": "https://www.youtube.com/watch?v=6QabjCcv1vY",
+      "publishedAt": "2026-12-11T05:30:12.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/6QabjCcv1vY/hqdefault.jpg"
     },
     {
       "type": "video",
       "category": "Tips & Tricks",
-      "title": "8-Iron Pitch and Run: When to Chip With an Iron #shorts",
-      "summary": "Short of a wet green with 60 feet to an uphill pin? JJ Wood plays an 8-iron pitch and run, landing it about 8 yards onto the green ...",
-      "source": "The Players Coach",
-      "url": "https://www.youtube.com/watch?v=E2nZ2xtpM88",
-      "publishedAt": "2026-12-10T03:36:32.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/E2nZ2xtpM88/hqdefault.jpg"
+      "title": "Comment “iron” and I’ll send you the iron pure secret",
+      "summary": "Comment “iron” and I'll send you the iron pure secret. Most golfers get this wrong and it destroys their swing. If your backswing ...",
+      "source": "Dan Lloyd Golf",
+      "url": "https://www.youtube.com/watch?v=ILQcakYKFNI",
+      "publishedAt": "2026-12-11T05:08:12.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/ILQcakYKFNI/hqdefault.jpg"
     },
     {
       "type": "video",
       "category": "Tips & Tricks",
-      "title": "Want to hit it longer and play better golf",
-      "summary": "FULL SWING TV는 골프 스윙의 정석을 배우고 싶은 모든 골퍼를 위한 채널입니다! 프로 골퍼의 스윙 분석부터 초보자 레슨, 아름다운 ...",
-      "source": "FULL SWING TV",
-      "url": "https://www.youtube.com/watch?v=hsAB1hx1b0c",
-      "publishedAt": "2026-12-10T01:48:51.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/hsAB1hx1b0c/hqdefault.jpg"
+      "title": "Golf Grip, Course Stories, and a 252-Yard Shot #bobdoessports #shorts",
+      "summary": "A ride along the course brings golf grip tips, childhood cartoon nostalgia, and stories from the fairway—ending with a shot on a ...",
+      "source": "Kyle McAlister",
+      "url": "https://www.youtube.com/watch?v=k3aAKlJsEZE",
+      "publishedAt": "2026-12-11T04:58:34.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/k3aAKlJsEZE/hqdefault.jpg"
     },
     {
       "type": "video",
       "category": "Tips & Tricks",
-      "title": "Get Up and Down Six Times in a Row",
-      "summary": "The fastest way to drop strokes isn't a new driver. It's getting up and down six times in a row. Try the around-the-world ...",
-      "source": "Foy Golf Academy",
-      "url": "https://www.youtube.com/watch?v=PQMvzoaZwSA",
-      "publishedAt": "2026-12-10T00:03:47.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/PQMvzoaZwSA/hqdefault.jpg"
+      "title": "Start hitting it pure. The Strike Ring builds better contact, consistency, and 10+ yards! 🏌️‍♂️",
+      "summary": "WANT 10 MORE YARDS OFF THE TEE? Stop swinging harder. Start training smarter. ⛳ Introducing the STRIKE RING — a golf ...",
+      "source": "Nextlevelgolf",
+      "url": "https://www.youtube.com/watch?v=25z2psAop4w",
+      "publishedAt": "2026-12-10T23:32:36.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/25z2psAop4w/hqdefault.jpg"
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "You put this gadget in your glove and it tells you when to start your downswing?",
+      "summary": "You put this gadget in your glove and the top your back swing is supposed to click or break and tell you when to start your ...",
+      "source": "Tom Gillis Golf Instruction",
+      "url": "https://www.youtube.com/watch?v=w6iRU4Gkejk",
+      "publishedAt": "2026-12-10T21:36:58.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/w6iRU4Gkejk/hqdefault.jpg"
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "Golf Swing Drill: Stop Coming Over the Top",
+      "summary": "Coming over the top is one of the most common faults in golf — and it's the main reason so many players slice it or pull it left.",
+      "source": "Mikey Golf, PGA",
+      "url": "https://www.youtube.com/watch?v=bQX9QFIwuV4",
+      "publishedAt": "2026-12-10T21:04:42.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/bQX9QFIwuV4/hqdefault.jpg"
+    },
+    {
+      "type": "article",
+      "category": "Swing",
+      "title": "Your golf swing *shouldn’t* look like everyone else’s. Here’s why",
+      "summary": "",
+      "source": "GOLF.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcU9RTWFTelUxZk9Fc0xpazF1T25vUTU0REt3WmlaMGlBTHQ0alFkcDd1V19YRnBMZ1d5LUdzOEIybF9aQ2xKVk53NWZRblN2bjJNVkF6UmtoVUJzM25WNGpjTUhDcVNVZUwzb09maGxGZFQwQjJYMUd4WUlTMlZUaXRHOTF3djJSVGt1Rg?oc=5",
+      "publishedAt": "2026-12-10T20:13:00.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "Give Me a LOW FIVE For Better Ball Striking 🖐️",
+      "summary": "FREE TRAINING* – Milo's 5 KEYS to Rotation https://milolinesgolf.com/5-keys-to-unlocking-a-rotational-golf-swing/ ...",
+      "source": "Milo Lines Golf",
+      "url": "https://www.youtube.com/watch?v=TF9lI-osEXw",
+      "publishedAt": "2026-12-10T19:45:18.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/TF9lI-osEXw/hqdefault.jpg"
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "Rotate your body for crisper golf shorts!",
+      "summary": "Rotate your golf potty throughout the golf swing to help you hit crisper golf shots. In this video, you see how the body rotates with ...",
+      "source": "Tom Gillis Golf Instruction",
+      "url": "https://www.youtube.com/watch?v=wkau5esp69I",
+      "publishedAt": "2026-12-10T18:54:22.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/wkau5esp69I/hqdefault.jpg"
+    },
+    {
+      "type": "article",
+      "category": "Courses",
+      "title": "The best public courses in Charlotte, ranked",
+      "summary": "",
+      "source": "Golf Digest",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUXU5Q1FDcHlPdEQ0VzVVUldpb0Z4U3Jtb2xydGV6R0ltVjdzOGJSeUwyaHU5WTh3YmZGT21qaGlRdkxpMGdoRGdMa0RSRC1TX25WS0VqR0ZtZTRfSFVxSWZCOVZrN2ktaElUMjFwS3Q2ZHZQWkhWeWREcF9MT2FrdEtB?oc=5",
+      "publishedAt": "2026-12-10T18:30:19.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "article",
+      "category": "Courses",
+      "title": "Golf club near Augusta National with Jack Nicklaus, Arnold Palmer, Gary Player courses unveils $8 million expansion",
+      "summary": "",
+      "source": "Golfweek",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQSkhiYTdoLWs5OVR1VVBWWnVHNGxLMDBnU2huZmZHa1BKT3N4eUp0bFF5WVpSOExVQ2p2V3N0NmpvUTdqZk1odkIwYXFuVmFCVEROQ3pIcUVKdjU2RDhmUGc2eFFtSzJyM09FTlcxNmdtYUlQMEFsOEZOSS1ZeDBCYkRnLWpoRi1uVFRDWHp6U0xidWN3dkdTenhUbzRpcTFiQzVKZVByM1Q0WHNQcmIwUi16WmxZNEI2SUhqbG5ZMlQtQ0ZlaWYya0xNdnJ4OVpfV3hNblM2aWhRLTI4TFpZWi1HZGxJNnZkeWJNczhpaUVEdk1fU1NPRXN6NE4tdElFQUJZTS1BZk8?oc=5",
+      "publishedAt": "2026-12-10T18:00:00.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "PGA Pro Choice Training Aid for Better Ball Striking - The Divot Board!",
+      "summary": "WANT BETTER BALL STRIKING? THIS TRAINING AID IS A GAME CHANGER!** What does a golfer with 1.5 years of experience ...",
+      "source": "Greens & Glory Golf",
+      "url": "https://www.youtube.com/watch?v=aDlfsTTgN7I",
+      "publishedAt": "2026-12-10T17:00:28.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/aDlfsTTgN7I/hqdefault.jpg"
+    },
+    {
+      "type": "article",
+      "category": "Swing",
+      "title": "MyGolfSpy Drill Of The Week: The Hinge-And-Turn Takeaway Drill",
+      "summary": "",
+      "source": "MyGolfSpy",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGd4RnVTOXJHbGR3T0xmWlA2eHYtYzBkQVJMR05hdjY5eXYzWTlXNnZaRTNvb0k2OGlvc19ZUzB4MFJyM3NGQ0JkUWdTclhYRlVPOFUxdzhvdVpkTGlpTVJkbUVjVnBoanhpdTJCT0JfVmNHY3VIOTNYLWxjWHlkdmN4VXdIcWhQbGx6ZUNaSWpZc25TQmFxbE40YnZJdw?oc=5",
+      "publishedAt": "2026-12-10T15:15:11.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "article",
+      "category": "Trends",
+      "title": "TaylorMade Tipped Its Hand On Two New Irons",
+      "summary": "",
+      "source": "MyGolfSpy",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSUJhdGFlRDhxQzMwd0xzYWJCajhQNlN1WV9xODBDaHFRY1d0R3BrdTRPa0twTFU3Wl90b2JYU1dhT1NYeE9ETlRBeTF3TnN0ckppQzJZX0hMM3I5cnNNcVZiZ3paNHBHTHVpZUtpOVBGTWRvTG9wck9ETC1rcE1menAtOTV5QQ?oc=5",
+      "publishedAt": "2026-12-10T15:15:11.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "article",
+      "category": "Trends",
+      "title": "We Tested Driver Attack Angle With Three Different Golf Balls. Here’s What Changed",
+      "summary": "",
+      "source": "MyGolfSpy",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcG9CLVFhNUhiQzZmWnNMVkUxU0dxSmt1dmw0RHJtSl92U0dLTF9ibVJmc1NSOGlqcjVzUS0zWm02eWRVX0wxdzVzVVN1amIyM0RUMXBsbmttVTF0S0d2NktFdVYtZ3VmVU1Makw5dU02UXVmaXl1QW1DQ2NGcHBocjMxbExwcHZtVkNqU0R5SU42eWN5dmxqN1R6My1pYWVyd0d6djlENVNCdw?oc=5",
+      "publishedAt": "2026-12-10T15:15:11.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "Use a ball to make a bigger backswing!",
+      "summary": "Use a ball to create a bigger back swing. You want to keep the ball in front of your chest as you go back and through and release it ...",
+      "source": "Tom Gillis Golf Instruction",
+      "url": "https://www.youtube.com/watch?v=4gblKrt_xRw",
+      "publishedAt": "2026-12-10T15:08:02.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/4gblKrt_xRw/hqdefault.jpg"
+    },
+    {
+      "type": "article",
+      "category": "Trends",
+      "title": "We Test And Rank The 5 Biggest Golf Gear Trends Of 2026",
+      "summary": "",
+      "source": "Golf Monthly",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ3JVRFhXWmRJZ2tyOXNwbGlTX19scThiOXhKSVVIdS01MWNmeEVpRUJZX1dzOWRSX3MxT0pwNy12UjhqMHc5UWc2aXNMM0o3Z1hXZ2lRRkt2UjFKQURwcnBoOWxack8zTXBaVUhiYnkxQmQtSWJoLUtFcTBfdk1fODNLS2F0clQzVXN4YnVCRm15YVpFaTFR?oc=5",
+      "publishedAt": "2026-12-10T12:56:50.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "article",
+      "category": "Courses",
+      "title": "Rory McIlroy-Backed Golf Course Powerhouse Bought In $2bn Deal",
+      "summary": "",
+      "source": "Golf Monthly",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMC0tb1NLYTJEZlF6Y3NKVVk3OFNhR3Y0aWZGOF9NZURRQ1k0WUgzSmJXcW9IeEV6M01QWjZlaXdoenRtc0tONXpIWkFPYUtER3VUbnNXQnhwV0xvbXd0WVdaUDNfZU5fQnlGSkJwWkhfY2VmbGxDMFZFLTVlbXFZWXlkU2pvSzJQNTl3NzVBRnlLVGhJdW1PU3B2LXhfZw?oc=5",
+      "publishedAt": "2026-12-10T11:41:47.000Z",
+      "thumbnail": ""
     },
     {
       "type": "video",
@@ -51,16 +191,6 @@
       "url": "https://www.youtube.com/watch?v=T4NDJagNljg",
       "publishedAt": "2026-12-09T23:00:17.000Z",
       "thumbnail": "https://i.ytimg.com/vi/T4NDJagNljg/hqdefault.jpg"
-    },
-    {
-      "type": "article",
-      "category": "Travel",
-      "title": "Sun Mountain at Las Vegas Paiute Golf Resort",
-      "summary": "",
-      "source": "GolfPass",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1BEVmZvc1JYcnB0QWJST29jRWxIbVZZR09HWmxWaEZvemxTTVhfck15QzdpMUs3MzZrazN6U1JONGdQd096MDVvd1FGcm51STNoRzM0VVJ2bnZwTEg1SXpaTWdoU2NZLTZhTEpjamdJQ2JFNExROFF0QnFtUzhwQzRkR1YwRV9CODJ2dDBuTl9PQUZEMVkwUjN2OTZ2UzA?oc=5",
-      "publishedAt": "2026-12-09T22:18:52.000Z",
-      "thumbnail": ""
     },
     {
       "type": "article",
@@ -103,26 +233,6 @@
       "thumbnail": ""
     },
     {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "How to Play Short Chip Shots Around the Green",
-      "summary": "Welcome to the SIMPLEST Golf Instruction Channel on the Internet! ⛳ Are you struggling to break 100 or 90? Fed up with ...",
-      "source": "Day One Golf",
-      "url": "https://www.youtube.com/watch?v=wS2lVcHifdo",
-      "publishedAt": "2026-12-09T17:30:12.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/wS2lVcHifdo/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "Try This Golf Grip Drill for More Stable Contact",
-      "summary": "The Pointer Drill helps you feel the trail-hand pressure point through impact. Pinch a tee, place your trail-hand index knuckle on ...",
-      "source": "CaliGolf Instruction",
-      "url": "https://www.youtube.com/watch?v=Nb85mEiVomM",
-      "publishedAt": "2026-12-09T17:00:35.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/Nb85mEiVomM/hqdefault.jpg"
-    },
-    {
       "type": "article",
       "category": "Swing",
       "title": "6 keys to Chris Gotterup’s powerful and effective swing, according to his coach",
@@ -131,16 +241,6 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcnc0Z1JsaUgzZGhFZE1ESWtJb3VrUDJybGVTSE9QbEhfLTREMkRTRE9VZ2h0Y3owUnNHWVBLOEVFb01vcUxXX052QW1veXBCQnpqOXNTVGFMWXRfRGpac1ljZXNORW9FdHJneTNoYUJSM2pjZ20xc0tUQ1NxZG0xNUxLcGkxTmxz?oc=5",
       "publishedAt": "2026-12-09T15:13:55.000Z",
       "thumbnail": ""
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "LOSING SWING SPEED AFTER 40? TRY THIS BAND DRILL. #golfspeed #speed #golftraining #golftips",
-      "summary": "Stop guessing and start building a Tour-level foundation. Unlock complete, expert-guided golf fitness programs and golf training ...",
-      "source": "Hit It Great - Powered by Joey D Golf",
-      "url": "https://www.youtube.com/watch?v=oAj8B6A3mgw",
-      "publishedAt": "2026-12-09T14:45:22.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/oAj8B6A3mgw/hqdefault.jpg"
     },
     {
       "type": "article",
@@ -153,43 +253,33 @@
       "thumbnail": ""
     },
     {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "Top 3 Weight Shift Mistakes in Golf! #golf #golfshorts #golfnetwork",
-      "summary": "Welcome to The Golf Note! Simple golf tips to help you swing better and score lower. In this channel you'll find: 🏌️ Driver ...",
-      "source": "The Golf Note",
-      "url": "https://www.youtube.com/watch?v=gIGAwf9gDC4",
-      "publishedAt": "2026-12-09T13:45:17.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/gIGAwf9gDC4/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "If you ever pop up your driver this golf lesson may help you a lot! We used impact bag to help",
-      "summary": "If you ever pop up your driver this golf lesson may help you a lot! We used impact bag to help get it done! ⛳️ #starttofinishgolf ...",
-      "source": "Start to Finish Golf Academy",
-      "url": "https://www.youtube.com/watch?v=kL_8bB-4bJU",
-      "publishedAt": "2026-12-09T12:10:18.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/kL_8bB-4bJU/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "Untitled",
-      "summary": "Comment TEMPO to receive my FREE PDF guide with 5 simple tips to improve your tempo and rhythm. Tempo and rhythm are not ...",
-      "source": "TMGOLF",
-      "url": "https://www.youtube.com/watch?v=mCw_XTqU_N4",
-      "publishedAt": "2026-12-09T06:20:42.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/mCw_XTqU_N4/hqdefault.jpg"
+      "type": "article",
+      "category": "Courses",
+      "title": "Why Great River Golf Club Stands Out in Connecticut Golf",
+      "summary": "",
+      "source": "Golf Digest",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV1Vrc0RaZ3dTaFd0YVZucjFRRWdMdG1SVEJvbXJVWHQwRG5IU2xrYk5LNDctd2dvN3VSV2ZwQ3loeXRiNFBaQzdKOXcwckEtYk9QZkdFXzVmeXR4TlpuWUpoQVZMaXpvYUZvclVXWmNNVXY3UzBCdzhhVVY2c3Y5YU9yQ1dtMW45NWZhbVphb0d6X3M?oc=5",
+      "publishedAt": "2026-12-09T01:31:45.000Z",
+      "thumbnail": ""
     },
     {
       "type": "article",
-      "category": "Travel",
-      "title": "The Resort Golf Club in Fort Worth, Texas, USA",
+      "category": "Swing",
+      "title": "Fix Your Slice with Topspin",
       "summary": "",
       "source": "GolfPass",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55RnNhMmVpNHFybTd2OWV6THBSOTBnQmE4M252aXlRVlVJbDdlZXVqNFNsRzJvSS1ka19oS09yOVFma1lGaF9UTVM4SlRaaTFGTHRrYzZBOE5pQ0NGbldiUkJnUEhaaVFKdGJnb1JvM3ZYR3M2N3BOMFFzTXYxZzg?oc=5",
-      "publishedAt": "2026-12-09T01:32:41.000Z",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYTdmV21VZEhkalpXODRLdmdwSnIwNlFvb1h0YTRydmgwNVJTMVIyOTR0TVl3SVg5cmxTUE9rYk1rdnZQWjNEclVXdDdDbG1XaW82SlJ5dlNJenpDQTJLX002R1EzS2NGdE81R05aazlqMmZOZGxzcVFSbE92a2lBNA?oc=5",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "article",
+      "category": "Short Game",
+      "title": "Chipping Contact Starts at Setup",
+      "summary": "",
+      "source": "GolfPass",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQnZjUTZoc0FUbl9naGNFU2VxSGlfM0MxQm9pWmVONTNQNHAxNTdkNFB1NVJXeE1rOE96U2o5SFNrbXdJemZvbldmdW9LQm50c3NLZlYxRnlKeFFkY3UwcHZTeTVhd3l5RDYyZVN6d0ZmYTRxcTlRTjhqX0g3SFhmQjAwUUZwZlU?oc=5",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
       "thumbnail": ""
     },
     {
@@ -210,96 +300,6 @@
       "source": "GOLF.com",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wOGpUc1A4NzR2cU81dVZyUzYtdEVqRkNTVmc1NDFQTjZmY2FyaFctTWV6bTJvTWQwZnhBbk1GMXotVU9Ddzcyck5pNDlPU3gtaWRwYTlrZ3hsdmprTGRQbTlFMA?oc=5",
       "publishedAt": "2026-12-08T17:07:48.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "⛳️🎯 **WANT TO LOWER YOUR SCORE? SHORT GAME IS THE ANSWER!**",
-      "summary": "WANT TO SHAVE STROKES OFF YOUR SCORE? YOUR SHORT GAME IS THE ANSWER!** Missed the green? No problem!",
-      "source": "Greens & Glory Golf",
-      "url": "https://www.youtube.com/watch?v=iaHrdeS2n-c",
-      "publishedAt": "2026-12-08T17:00:19.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/iaHrdeS2n-c/hqdefault.jpg"
-    },
-    {
-      "type": "article",
-      "category": "Trends",
-      "title": "Tour Edge Exotics Max 2.0 Driver Review: A Slice-Busting Fairway Finder",
-      "summary": "",
-      "source": "Golf Monthly",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQmhfRW9ON3g1eDNOZ1lrNGVQM2RSc094Rkl6bUtuSWVlV2xVb0hReFBiRFJ6SnFPU05PSG10V1NheTB4dDZnNm9CcjRYU2UtWV83ZTQ0cGFnb0J5LXFwM3VnVVl1Rkx1YjJuWFZqMFNNbjJTb1dhQlUxTjlFc09jeW1xN1BTZHB0RnVN?oc=5",
-      "publishedAt": "2026-12-08T15:00:00.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "article",
-      "category": "Trends",
-      "title": "Tour Edge Exotics LS 2.0 Driver Review: Tour-Level Speed Without The Eye-Watering Price Tag",
-      "summary": "",
-      "source": "Golf Monthly",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM0dfdUZYWUlvQXNtb01xcVdHNGVWXzBNQVFLYTVfNk12cW9GTEd3bXZnT2NNOGgydExoQmNma09aZmNmSl9idDZqRjJ3bmEyanpJWVJuZTlQbDBzQ0gxMzRIVWtjX3hhZW5jc245YjRSLXpIWXRxSTZhRm1UdXFJRUZjLW9pNC1XUkE?oc=5",
-      "publishedAt": "2026-12-08T15:00:00.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "article",
-      "category": "Trends",
-      "title": "The 10 Biggest Golf Equipment Surprises Of 2026",
-      "summary": "",
-      "source": "MyGolfSpy",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbVZKdS1HVnZieXVXWDlNWE9NWXZuLWdDbU1SNzRMc2N2RmdqOXM1RFRBd0pUQ09UdWp1YlhmX1p0LWdITXhWclBJblY4OTJHRmh4UDdRRHV4Nzk0a25UMExLNThhaXhfUDFVSlFQR0ZTbXJWek1vb0Fiano1bVdxcDA5bWRTM2NJTzU0?oc=5",
-      "publishedAt": "2026-12-08T13:10:48.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "article",
-      "category": "Trends",
-      "title": "Driver Ball Position: Where It Goes Wrong (And How To Spot It)",
-      "summary": "",
-      "source": "MyGolfSpy",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdTM0aHhxVERKemhZNjB6YW42aFlSVWFKQXdBMk5xUy11bDI3M3U2SVg3djRVN00wQ1NyX012TXY2M0lsMXhDUmg2SnhjV3RkTGNHWDBYNDd1NFlSdjdlRnAtOXpqTVFRNmZkcnhZdHV3eUV6NnpybE83VjlBTWQ5Z2NmTnJsdXNVSC1oQXQ2UFJFTE9GUEt2blo0WQ?oc=5",
-      "publishedAt": "2026-12-08T13:10:48.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "article",
-      "category": "Trends",
-      "title": "Is It Time For Golf To Create Separate Equipment Rules For Men And Women?",
-      "summary": "",
-      "source": "Golf Monthly",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYTVRdElEalE0Q25oSVo1NGpfMUt6SlhqRjFKVGZNQnlyOERqelh6d1ZIa0ZkbVNQLW81NU1MRWtQVVVRNkRvcVpWUGZNUWJwUERwQ1Y5RHRrVDEtc0NyR29WMVJmVmxjVDh1Y2hiRE9XSlZYQlA0ZEdDZXQ2VEhPSUtFZ1QwTW1SRHZyTGYxekxwYTl1LXA4ZEVUVlVJTnB5aEo2T2RES2V1a052bnc?oc=5",
-      "publishedAt": "2026-12-08T13:09:19.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "article",
-      "category": "Trends",
-      "title": "What we can learn from Tiger Woods’ golf ball fitting",
-      "summary": "",
-      "source": "GOLF.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdkQ2eXpFdm01V3BCSE5ZZ1N5dGl6WTgycjc0S0ptcnZRbXMzSGxET0lZT0ROMUNOUGtKT1NHcXp6cDkwQ0c5WW84VWdQal9Sa3FJNk1aZURONV9iS0hkLVQ2TTZhNVpncTV4TGszTlpWWGtNYmJGUjEyM2ctVnp0WkV3?oc=5",
-      "publishedAt": "2026-12-07T23:19:39.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "article",
-      "category": "Trends",
-      "title": "Attention Costco Shoppers! A new Kirkland 4-piece golf ball is coming",
-      "summary": "",
-      "source": "MyGolfSpy",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVUg3emtHWlVoSzJRNzc0NmJlZWd3d2U4QlI1bHRhcVJ2Ukx0M3dJZjdBaVY4NV9EUWxBMkx2Z3FhVUNST1FqMFJJUTItRDJGOTlBSkZLQ3dhYVZ0Umt2MkdkbTk2LXdOUU9faE1rZFpidWV1eHhxOU9fQ0FpRGYtRFJNamR3eHZzNTZqOGlrWTdybkdZYThtRVktZ0prTWY0b211dy1Xcw?oc=5",
-      "publishedAt": "2026-12-07T21:35:48.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "article",
-      "category": "Courses",
-      "title": "Golf course on dying Florida citrus grove gets county commission approval — again",
-      "summary": "",
-      "source": "Golfweek",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVXh2Zm1zajkteUJuc19WM2NUb2hRR0FhWlBSZG9yQ1BXNXhlRVFxY1Q2TVc3RzN4YXNFanRpNm5FWEZOWmJyUklNX3ZQWWF2bE9zcTAtcXJhVFphdnk0MGNhVExhazBpcHE4TjV2Y0lwQi1kcUV1ck9HaThqRXVUNm9TcVhKUFZjQUU0Wkc2ajhlNzhtRUNKbnFCM2lTMXctOTJBaFZQREwtSGZQMTRiWmlzT3lXRmR0M1JmcklBem9xNVByQkhmQV9vT2JoUXlYM19EVA?oc=5",
-      "publishedAt": "2026-12-07T20:00:00.000Z",
       "thumbnail": ""
     }
   ]
