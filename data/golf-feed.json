@@ -1,7 +1,67 @@
 {
-  "generatedAt": "2026-12-21T21:41:54.850Z",
+  "generatedAt": "2026-12-22T07:36:21.971Z",
   "youtubeEnabled": true,
   "items": [
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "These driver tips are the best!!",
+      "summary": "These Driver tips are amazing. Make sure to check out my channel because I have great driver tips to help you set up to the ball.",
+      "source": "Tom Gillis Golf Instruction",
+      "url": "https://www.youtube.com/watch?v=5x9yYuOy_ng",
+      "publishedAt": "2026-12-22T03:26:20.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/5x9yYuOy_ng/hqdefault.jpg"
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "This Swing Change Fixed My Ball Striking #golf #golfshorts #golftips #golfswing",
+      "summary": "I went looking for more distance and ended up discovering one of the biggest breakthroughs in my golf swing. Learning how to ...",
+      "source": "Bryden Anthony",
+      "url": "https://www.youtube.com/watch?v=n2x45d5DJvw",
+      "publishedAt": "2026-12-22T03:20:08.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/n2x45d5DJvw/hqdefault.jpg"
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "Dragging the handle forward could be costing you both speed AND control.",
+      "summary": "Demystify your golf swing for 2027. ⛳️ Dragging the handle forward could be costing you both speed AND control. Watch what ...",
+      "source": "Malaska Golf",
+      "url": "https://www.youtube.com/watch?v=qPbhcjbwQDQ",
+      "publishedAt": "2026-12-22T03:03:00.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/qPbhcjbwQDQ/hqdefault.jpg"
+    },
+    {
+      "type": "article",
+      "category": "Travel",
+      "title": "Sun Mountain at Las Vegas Paiute Golf Resort",
+      "summary": "",
+      "source": "GolfPass",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1BEVmZvc1JYcnB0QWJST29jRWxIbVZZR09HWmxWaEZvemxTTVhfck15QzdpMUs3MzZrazN6U1JONGdQd096MDVvd1FGcm51STNoRzM0VVJ2bnZwTEg1SXpaTWdoU2NZLTZhTEpjamdJQ2JFNExROFF0QnFtUzhwQzRkR1YwRV9CODJ2dDBuTl9PQUZEMVkwUjN2OTZ2UzA?oc=5",
+      "publishedAt": "2026-12-22T00:21:07.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "The Simple Trick to Better Distance Control Around the Green",
+      "summary": "Are your chip shots constantly finishing too far past the hole or coming up way short? One of the biggest challenges in golf is ...",
+      "source": "Golf Reboot",
+      "url": "https://www.youtube.com/watch?v=n-Xqx4C-d3A",
+      "publishedAt": "2026-12-21T22:00:24.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/n-Xqx4C-d3A/hqdefault.jpg"
+    },
+    {
+      "type": "article",
+      "category": "Travel",
+      "title": "Jones at Sea Trail Golf Resort and Convention Center in Sunset Beach, North Carolina, USA",
+      "summary": "",
+      "source": "GolfPass",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbWd0Sm1HN09Kd1RwMmRyVzB0WGtEcURmZVBZQzJ1SFMtSHNPajFVQ0dueVZ6cWFyNlFqNWdzWkRpcW9MYlVabURkSU9ES1hQN0xnR3BmZzBsMFJ1ZDJRQ2xkMHp1eThXOTV0OTVzWGhFQWhiUUtOMkM3ZF81SGNoS0dDTHhZVl9pdWc2clpEUEJvTFN1OW8xQndYQU1vVklvZzlockI5WV9QUQ?oc=5",
+      "publishedAt": "2026-12-21T21:35:55.000Z",
+      "thumbnail": ""
+    },
     {
       "type": "video",
       "category": "Tips & Tricks",
@@ -13,14 +73,14 @@
       "thumbnail": "https://i.ytimg.com/vi/mRoKKzXcVe8/hqdefault.jpg"
     },
     {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "Control you Distance with This Drill #golf #golfswing #golfgear #golfnetwork #golfer #golftips",
-      "summary": "Welcome to Get Good At Golf! Thanks for stopping by the channel, if you're new, please feel free to subscribe, it helps us grow and ...",
-      "source": "Get Good At Golf!",
-      "url": "https://www.youtube.com/watch?v=VlCYpczFvkE",
-      "publishedAt": "2026-12-21T19:30:24.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/VlCYpczFvkE/hqdefault.jpg"
+      "type": "article",
+      "category": "Courses",
+      "title": "Richter Park Golf Course in Danbury, Connecticut, USA",
+      "summary": "",
+      "source": "GolfPass",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPXzlkVWU4TlEtQkl4YVZjZ0ZoQ01GYXdwZDRjUmMtcmhCR1d2Sl9aUHJqaHFaOEE4NlhDcjZLQ0JhbllTUV9mQVBKbm1FY2NOMVh3emlvY2F0UHN2NmpkbUp4bVVSSW5BUEpkdHRGTkY4NWgtZGRnV1l3ZjhhTlFDMmNhNA?oc=5",
+      "publishedAt": "2026-12-21T20:16:32.000Z",
+      "thumbnail": ""
     },
     {
       "type": "video",
@@ -31,16 +91,6 @@
       "url": "https://www.youtube.com/watch?v=ruIL7q5vG1A",
       "publishedAt": "2026-12-21T19:15:56.000Z",
       "thumbnail": "https://i.ytimg.com/vi/ruIL7q5vG1A/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "Want a Better Backswing? Try This Drill! # shorts #golf #golfer #golfswingtips #backswing",
-      "summary": "Want to improve your backswing plane? This simple alignment stick drill will help you understand how to keep the clubhead out in ...",
-      "source": "Jeff Robinson Golf",
-      "url": "https://www.youtube.com/watch?v=tk7skKoodEE",
-      "publishedAt": "2026-12-21T18:00:03.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/tk7skKoodEE/hqdefault.jpg"
     },
     {
       "type": "article",
@@ -83,6 +133,26 @@
       "thumbnail": "https://i.ytimg.com/vi/c_Y53WSeDXE/hqdefault.jpg"
     },
     {
+      "type": "article",
+      "category": "Trends",
+      "title": "“Your Driver And Iron Swings Are The Same”: Myth Or Fact? Here’s What Tour Players Do",
+      "summary": "",
+      "source": "MyGolfSpy",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU29fNlJOMlV1VVNqQkhMa1NYdFpUZ214YmFHeTA3SjBoVFdMZVVTY0RQTC1RRHFkeDF6RlF6d2FfeFVFYkxicWN6azZtbjJiTDNtaHdvUmlZeUF6ODRYYWRPX0p0ZkxQdi1kQ2ZvLXFwWDNBRFFqWGIxRTcxQkZZX3hSZUVRMEtMREZHMW9taHVLNjZWNzRmRzBsd0pTb1VzMGRhZVJmRXpzZ3MzWkluWVRqZkxqNmM?oc=5",
+      "publishedAt": "2026-12-21T14:47:36.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "article",
+      "category": "Trends",
+      "title": "We Asked the MyGolfSpy Staff What Golf Equipment Is Worth Their Own Money",
+      "summary": "",
+      "source": "MyGolfSpy",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYk01M0puNnUwSWVwQzNiOVdSYXR3ZUdiZmNRNWgwUXlJUXR3M2lzM0pucm42U2FBbXVkYWw1MWNoa1dTRWYxbmNZWC0zMDNrSVZtRF9JZ2xlS012T3ZRa2JWSk5mVklhR1FTLU5FUDlfTi1UMUd2bVRqZGszcnZjWHFsVWlJbzlJUkxPeWVCUQ?oc=5",
+      "publishedAt": "2026-12-21T14:47:36.000Z",
+      "thumbnail": ""
+    },
+    {
       "type": "video",
       "category": "Tips & Tricks",
       "title": "Why your golf swing isn't improving (and how to fix it) #golf #golftips #golfswing",
@@ -91,6 +161,16 @@
       "url": "https://www.youtube.com/watch?v=Sa32eRS7HSk",
       "publishedAt": "2026-12-21T13:00:15.000Z",
       "thumbnail": "https://i.ytimg.com/vi/Sa32eRS7HSk/hqdefault.jpg"
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "Watch What Happens After Impact | Golf Swing Tip",
+      "summary": "Watch the chest keep turning after impact, then check the finish. Can you stay balanced on your lead side? Film a swing from ...",
+      "source": "Ben Huang",
+      "url": "https://www.youtube.com/watch?v=YiWMDmDu8Y4",
+      "publishedAt": "2026-12-21T03:27:29.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/YiWMDmDu8Y4/hqdefault.jpg"
     },
     {
       "type": "video",
@@ -165,6 +245,16 @@
     {
       "type": "article",
       "category": "Trends",
+      "title": "Worth It Used? Mizuno JPX 925 Hot Metal Irons For $800",
+      "summary": "",
+      "source": "MyGolfSpy",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY2ltbUZOY1RsRVNCd25PQlNscEItME9PeWNtU1pMTmZCcmU5SnRVMDZyS3JZNlBJRzk2VHpma0JUcmM5MVVNNF92N0VFdVI4dzhoTzMxeE4zTE5uY3NKRkoxZHNXenJ3VVU2ODFrT2VZZW9KQ3owYXFfVEVla1hhakl1bzNMak41YW5UZnVCbFBTdw?oc=5",
+      "publishedAt": "2026-12-20T11:52:35.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "article",
+      "category": "Trends",
       "title": "Golf Shaft Torque: What It Is And Why It Matters",
       "summary": "",
       "source": "MyGolfSpy",
@@ -204,16 +294,6 @@
     },
     {
       "type": "article",
-      "category": "Travel",
-      "title": "Jones at Sea Trail Golf Resort and Convention Center in Sunset Beach, North Carolina, USA",
-      "summary": "",
-      "source": "GolfPass",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbWd0Sm1HN09Kd1RwMmRyVzB0WGtEcURmZVBZQzJ1SFMtSHNPajFVQ0dueVZ6cWFyNlFqNWdzWkRpcW9MYlVabURkSU9ES1hQN0xnR3BmZzBsMFJ1ZDJRQ2xkMHp1eThXOTV0OTVzWGhFQWhiUUtOMkM3ZF81SGNoS0dDTHhZVl9pdWc2clpEUEJvTFN1OW8xQndYQU1vVklvZzlockI5WV9QUQ?oc=5",
-      "publishedAt": "2026-12-19T03:43:48.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "article",
       "category": "Trends",
       "title": "Become a better putter from home with this exclusive promo",
       "summary": "",
@@ -221,86 +301,6 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQNW9ldWp1QnNOaDUyRVlNaEF4T1JmbE45bGdQN1BTeFllQ1NVdEJTMDY5YUNNRWw1OEFLQm8tZVlvbGJUSFZ2a2Y0RjlYRzlnSm91U3U3d0VwNUZPQmNUR3o5MVpRcWgwejRlS1YzRDJuTzNaRjU2VA?oc=5",
       "publishedAt": "2026-12-18T16:45:50.000Z",
       "thumbnail": ""
-    },
-    {
-      "type": "article",
-      "category": "Courses",
-      "title": "Beau Welling renovates golf course where he grew up in South Carolina",
-      "summary": "",
-      "source": "Golfweek",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQb25WV1VNLTQ2V043RjVITUtsOUVkbFN2cFRLeTFkNnFYMFluZGdURUZRWWlQZ1Z3dC1KVjdWelY2SFBaRnRpMGtSd2EzdDBIUHFYQjAwSDlHMi1tYW94YzlEWkN0ZmY4SVE3Q0Q2ck03aU16SUVUaTV6TERPUjlnZE9RUHMyZTI2TUtBeENjMUtpMHNGSllqZDlfcWo1d2tqMHlVZXRsT3lTNkMzamctMi1Rb0JTMk9wOTJDZVoxN0gyaTJTc200djVPNGNaU2RkNmhlelVxZjg0QmxwV29fTThlT2FhSjc0TTc5R1V3?oc=5",
-      "publishedAt": "2026-12-18T14:01:00.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "article",
-      "category": "Trends",
-      "title": "Is A 4-Piece Golf Ball Better Than A 3-Piece? We Checked The Data",
-      "summary": "",
-      "source": "MyGolfSpy",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMF83X3NIMFlVUUo4QUFHM2lNejQ5d0FzWERBMzY3QUU5ODVzNFBDRjZGb0VTRXVGZUVoWERES1R0TVVCU05Tek9seFNhU3Z4VXF6bEk5NDNLTXJyODFYU3FrdGJiY3NfVmI1MmxaNnpzN29Oa205YjVxSXM3MXFxcXpvVFk1YjZZWUtBYzZwUjJRaGUyRDZ2LWZVM0FBYTZzUUE?oc=5",
-      "publishedAt": "2026-12-18T12:17:23.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "article",
-      "category": "Trends",
-      "title": "Do You Need A Mallet Putter If You Miss Short Putts?",
-      "summary": "",
-      "source": "MyGolfSpy",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeG5sR1diNDZ5RVh6THVETFJib3N6czhkVXZSamFHcUpGM1VvR3EwdnBJVjhNSHZRQlpvTXpjOW1DWWwwQ3JPY25iQXYxS3BfWWY3YUZ6RDhlZ2o2RDZ3M1N5aE53RnFmRGF1UXJkY1NkdXA5TVBkUnd1czUxQmlqc2pwTkdQTkdLZ0ZfUGJMaEw?oc=5",
-      "publishedAt": "2026-12-18T12:17:23.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "article",
-      "category": "Short Game",
-      "title": "Follow these 3 steps to hit crisp pitch shots off of tight lies",
-      "summary": "",
-      "source": "GOLF.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWW5sMDlXcWcyb3BlTlpQUVRoWkxqY3lwcWhWRnJDWHRGZWlwVTBacWZVdDBXREs4RjREY2tOaHkzd09GZ0hiWnNPNmpxS1NFRWRMYWo4ckpBVVoxRGpGSHlfdVl5WHZOcmJPRS1hTmZ6WlJjNmtpREdLYkkyLWloWTZFTUdDQ01m?oc=5",
-      "publishedAt": "2026-12-17T17:35:42.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "article",
-      "category": "Courses",
-      "title": "Stonelick Hills Golf Course in Batavia, Ohio, USA",
-      "summary": "",
-      "source": "GolfPass",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMmMzaFFlcTJ0cy1YcEVpbndCOHJmNWVNemZXY2NUM2o1bE80MXhaOFFwT3VwSkRRMmdxV3VHRldpaWtmRXpCcVppSWk1N0ZFZVZWdlVhMFQtR0NpVGJWWWFTNDF2XzZWekZrbEhERGg5WGx6Q0tIM2JweUQtU1BIdVBEOTBEMGxw?oc=5",
-      "publishedAt": "2026-12-17T12:20:15.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "article",
-      "category": "Swing",
-      "title": "The Ben Hogan Setup Move Most Amateurs Ignore",
-      "summary": "",
-      "source": "MyGolfSpy",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1EckVzVW1mOG50OV9iS0NEZi1yVlZ0M3J4UDVNeWlsMU1BMEJXelpnS3NJMVhwdGdPOUVURjIzRTNFdEZSYkE?oc=5",
-      "publishedAt": "2026-12-17T12:06:23.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "article",
-      "category": "Swing",
-      "title": "Creative Short Game Drill",
-      "summary": "",
-      "source": "GolfPass",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5d19zLXJrVnpPOTRCMW5aNEpKYXc5OGRObFdxUXNmVlB4YnZYOC1Ca0NLbmhja0FJSGktSU9GRHVPeHpMVGdhaWtWUlJFa2JydFE5dzE5WEdwTnREZUVwbENpZWcxZ2x4Q1BkeUtjRy1wSUtiS1B3Ti1rRDdKZw?oc=5",
-      "publishedAt": "2026-12-17T08:00:00.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "👣 Trail foot back, foot flared open chipping technique. #shortgame #golftips #golf #golfswing",
-      "summary": "carmelvalleyranch6264 @raybanmeta @titleist #pga #professional #coach #coachcoop #tpi #tpicertified #golf #golflife ...",
-      "source": "Cooper Essick Golf Instruction",
-      "url": "https://www.youtube.com/watch?v=fDBVif_u0bM",
-      "publishedAt": "2026-12-17T05:47:50.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/fDBVif_u0bM/hqdefault.jpg"
     }
   ]
 }
