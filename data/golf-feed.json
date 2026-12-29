@@ -1,7 +1,37 @@
 {
-  "generatedAt": "2026-12-28T23:24:38.299Z",
+  "generatedAt": "2026-12-29T08:23:55.988Z",
   "youtubeEnabled": true,
   "items": [
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "Stop and Fix Your Golf Slice",
+      "summary": "Stop slicing your golf shots! Learn simple tips to fix your golf slice, improve your swing, and hit straighter, more consistent shots.",
+      "source": "GolfDr™ App",
+      "url": "https://www.youtube.com/watch?v=mhHKDUhZi2s",
+      "publishedAt": "2026-12-29T07:39:23.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/mhHKDUhZi2s/hqdefault.jpg"
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "What Skateboarding Taught Me About the Golf Swing #golf #golfshorts #golftips #golfswing",
+      "summary": "I went to my golf coach looking for more distance and ended up fixing one of my biggest swing flaws. My skateboarding ...",
+      "source": "Bryden Anthony",
+      "url": "https://www.youtube.com/watch?v=kBBO3l33aMM",
+      "publishedAt": "2026-12-29T03:25:08.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/kBBO3l33aMM/hqdefault.jpg"
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "Moe Norman setup tips | 4 fixes for golfers who don't turn like they used to ⛳️",
+      "summary": "Moe Norman put all ten fingers on the club and said the overlap and interlock grips stink. The rest of his setup was built for control, ...",
+      "source": "CERGOLF",
+      "url": "https://www.youtube.com/watch?v=7T0ghUPkWIY",
+      "publishedAt": "2026-12-29T02:05:33.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/7T0ghUPkWIY/hqdefault.jpg"
+    },
     {
       "type": "video",
       "category": "Tips & Tricks",
@@ -11,16 +41,6 @@
       "url": "https://www.youtube.com/watch?v=LxrA4SkQyqA",
       "publishedAt": "2026-12-28T22:22:54.000Z",
       "thumbnail": "https://i.ytimg.com/vi/LxrA4SkQyqA/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "Slow putts lip out too: what the edge of the hole does to the ball | Fact Caddie",
-      "summary": "A putt rolling slower than walking pace can still lip out. It only has to catch the edge of the hole. The ball tips over the rim and ...",
-      "source": "Fact Caddie",
-      "url": "https://www.youtube.com/watch?v=L0YYdXRAe5s",
-      "publishedAt": "2026-12-28T21:42:09.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/L0YYdXRAe5s/hqdefault.jpg"
     },
     {
       "type": "video",
@@ -35,16 +55,6 @@
     {
       "type": "video",
       "category": "Tips & Tricks",
-      "title": "Comment MORE and I’ll send you the full video on how to keep your swing on plane, so you can see",
-      "summary": "Comment MORE and I'll send you the full video on how to keep your swing on plane, so you can see where your club is delivered ...",
-      "source": "Golf with MAGS",
-      "url": "https://www.youtube.com/watch?v=68j_iEHVKRw",
-      "publishedAt": "2026-12-28T20:53:55.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/68j_iEHVKRw/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
       "title": "TRS Golf Slider Training Aid Review: Can It Help Fix Your Swing?",
       "summary": "Considering the TRS Golf Slider training aid? This review covers its design, ease of use, and claimed benefits to see if it can help ...",
       "source": "Origyn",
@@ -55,32 +65,12 @@
     {
       "type": "video",
       "category": "Tips & Tricks",
-      "title": "Iron Compression Tip to Try #golf #shorts",
-      "summary": "Want cleaner contact with your irons? Try this tip: let your hands lead and compress the ball. Practice 5 slow swings and tell us ...",
-      "source": "robinson hidalgo",
-      "url": "https://www.youtube.com/watch?v=OMxtDCnWm4Y",
-      "publishedAt": "2026-12-28T16:30:12.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/OMxtDCnWm4Y/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "Gain Extra Distance from the Correct Driver Loft! #golf #beginnergolf #golfswing #break100 #golftips",
-      "summary": "Welcome to the SIMPLEST Golf Instruction Channel on the Internet! ⛳ Are you struggling to break 100 or 90? Fed up with ...",
-      "source": "Day One Golf",
-      "url": "https://www.youtube.com/watch?v=Ro4uhB5JGdM",
-      "publishedAt": "2026-12-28T16:30:08.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/Ro4uhB5JGdM/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "Golfers: Improve Your Hip & Spine Mobility ⛳ | Stick Mobility Drill | KINETIC FLOW Kinetic Flow",
-      "summary": "Golf is not just about your swing. It's also about how well your body moves. Golf involves coordinated movement through the hips, ...",
-      "source": "Kinetic Flow",
-      "url": "https://www.youtube.com/watch?v=d0EOYCNquFY",
-      "publishedAt": "2026-12-28T07:28:30.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/d0EOYCNquFY/hqdefault.jpg"
+      "title": "If you have an inconsistent takeaway, try this with alignment sticks and a @hackmotion sensor 😎",
+      "summary": "",
+      "source": "Peter Finch Golf",
+      "url": "https://www.youtube.com/watch?v=J4kljKS_Exk",
+      "publishedAt": "2026-12-28T18:00:30.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/J4kljKS_Exk/hqdefault.jpg"
     },
     {
       "type": "article",
@@ -300,6 +290,16 @@
       "source": "GOLF.com",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5CLTl1YzRPbV9TVk00R0Jrem1SQ2d4c3lBb1dfUmxoSkV3SlJnUmI3Q0w3bFk3RTFoekpTcEw4QVQxTXE1ZTZOZg?oc=5",
       "publishedAt": "2026-12-23T15:19:45.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "article",
+      "category": "Courses",
+      "title": "The Skyway Golf Course At Lincoln Park West",
+      "summary": "",
+      "source": "Golf Digest",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVXl0WW53TWlZdG5qTlBfVnFja3d3S3dnRnJiTElSZXdaSW1idjZJUE9kVDROY0RJVGhRR1U5VzBzVTBqV3RSN0RvNmFwcGs3TDlWMzE1VHZfTjY0YUQzaHJBNTdLcDA4TWdqUkNlRUp4VHlCTmV0X2hwNzVacHpZZG14MERoa2phU3B4X3k1MG9mSmphbVBzUElyNUVhMmRL?oc=5",
+      "publishedAt": "2026-12-23T12:50:35.000Z",
       "thumbnail": ""
     }
   ]
