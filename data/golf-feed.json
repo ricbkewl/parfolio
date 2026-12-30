@@ -1,46 +1,96 @@
 {
-  "generatedAt": "2026-12-29T20:49:17.363Z",
+  "generatedAt": "2026-12-30T07:58:43.148Z",
   "youtubeEnabled": true,
   "items": [
     {
       "type": "video",
       "category": "Tips & Tricks",
-      "title": "Survival Golf — Choke Down, Press Your Wrists, and Play the Predictable Slice",
-      "summary": "Consistency is not hitting it straight. Consistency is a ball that curves the same predictable way, every single time. This is survival ...",
-      "source": "Irvine Golf Lab",
-      "url": "https://www.youtube.com/watch?v=vyo29BOBLyg",
-      "publishedAt": "2026-12-29T20:41:18.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/vyo29BOBLyg/hqdefault.jpg"
+      "title": "What happened… golf trick shots",
+      "summary": "",
+      "source": "AJ Jones Golf",
+      "url": "https://www.youtube.com/watch?v=63rMeBGucjU",
+      "publishedAt": "2026-12-30T07:31:01.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/63rMeBGucjU/hqdefault.jpg"
+    },
+    {
+      "type": "article",
+      "category": "Courses",
+      "title": "Mercer Oaks Golf Course - West Course in Princeton Junction, New Jersey, USA",
+      "summary": "",
+      "source": "GolfPass",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUU5tbDdrN3JCTnJjSkJnQW1uTmdxYUNUMzE4c0l0N0NxSVhwbTFLUU5BSlRSTWlzSVR0SkpZOXRzcVdFY3NzRVdzMlNqa2lHVjFlWjZPUE1Uc19OWFpNMENZak1VQnVNbGUwZGd2MG1QZXpoRk5hbFpqUGRlYjJwYmo4QldTSGFjS3Y0UlF1MUhxMlU?oc=5",
+      "publishedAt": "2026-12-30T04:25:28.000Z",
+      "thumbnail": ""
     },
     {
       "type": "video",
       "category": "Tips & Tricks",
-      "title": "You Already Know How to Release the Golf Club! #shorts",
-      "summary": "Ad | Learn how to release the golf club naturally with this simple progressive golf swing drill. Develop your instinctive throwing ...",
-      "source": "Matt Baker Golf | Malaska Certified Coach",
-      "url": "https://www.youtube.com/watch?v=K9mqeqDDWF4",
-      "publishedAt": "2026-12-29T20:16:40.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/K9mqeqDDWF4/hqdefault.jpg"
+      "title": "This Swing Plane Hack WORKS! #golf",
+      "summary": "To swing the golf club on plane one needs to understand how to grip the golf club.",
+      "source": "The Golfing Werewolf",
+      "url": "https://www.youtube.com/watch?v=tnivJ0Ys7aI",
+      "publishedAt": "2026-12-30T01:42:04.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/tnivJ0Ys7aI/hqdefault.jpg"
     },
     {
       "type": "video",
       "category": "Tips & Tricks",
-      "title": "Are you Fighting Physics in Your Golf Swing? #golfswing #golfcoach #golf #golflife #dewizgolf",
-      "summary": "What if your efforts to generate more clubhead speed are actually costing you distance? Think of your hands as a moving car and ...",
-      "source": "deWiz Golf",
-      "url": "https://www.youtube.com/watch?v=4geBPJBQuiE",
-      "publishedAt": "2026-12-29T19:39:45.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/4geBPJBQuiE/hqdefault.jpg"
+      "title": "How Can a Golf Ball Land and Roll BACKWARD? ⛳️",
+      "summary": "It's not really the grooves. On a dry ball, a robot swinging a wedge with no grooves lost only about 15% of its spin. Add moisture ...",
+      "source": "Golf Facts",
+      "url": "https://www.youtube.com/watch?v=oq2PYyiQY5Q",
+      "publishedAt": "2026-12-30T01:32:25.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/oq2PYyiQY5Q/hqdefault.jpg"
     },
     {
       "type": "video",
       "category": "Tips & Tricks",
-      "title": "Is Your Hip Slide Causing Thin and Fat Shots?",
-      "summary": "Inconsistent ball striking? Your hips might be making this one crucial mistake! Hips sliding past your lead foot → You stop rotating ...",
-      "source": "Dave Phillips | Elite Performance Coach",
-      "url": "https://www.youtube.com/watch?v=iJje906vMVw",
-      "publishedAt": "2026-12-29T19:00:37.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/iJje906vMVw/hqdefault.jpg"
+      "title": "Fix Your Chicken Wing Golf Swing for More Speed and Straighter Drives",
+      "summary": "Want more clubhead speed without swinging harder? Craig Jones demonstrates how correcting a chicken wing in your golf swing ...",
+      "source": "Face First Golf",
+      "url": "https://www.youtube.com/watch?v=6hUdq_egnw4",
+      "publishedAt": "2026-12-30T01:00:21.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/6hUdq_egnw4/hqdefault.jpg"
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "Can a High School Golfer I Found on YouTube Help Fix My Swing After 55?",
+      "summary": "I found a high school golfer on YouTube and wondered what I could borrow from his swing after 55. Watching us side by side, ...",
+      "source": "John(AJC) Golf Smart for Senior Players",
+      "url": "https://www.youtube.com/watch?v=O3wG0wGdQpI",
+      "publishedAt": "2026-12-30T00:47:41.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/O3wG0wGdQpI/hqdefault.jpg"
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "Does Teeing Your Golf Ball Higher Stop You From Popping Up Drives??? TIP TUESDAY #golfswing",
+      "summary": "This week's TIP TUESDAY is an interesting one. Joel talks about teeing the ball higher to eliminate sky balls off the tee! Sounds ...",
+      "source": "Golf Nerd Indoor Golf Training",
+      "url": "https://www.youtube.com/watch?v=ixN47NoUYs8",
+      "publishedAt": "2026-12-29T21:27:06.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/ixN47NoUYs8/hqdefault.jpg"
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "Golf Swing Tip: Keep Your Trail Arm Straight Through Impact",
+      "summary": "What your trail arm does through impact has a big effect on your speed and strike. If it collapses or breaks down early, you lose ...",
+      "source": "Mikey Golf, PGA",
+      "url": "https://www.youtube.com/watch?v=9a9S-GEc-uE",
+      "publishedAt": "2026-12-29T21:06:00.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/9a9S-GEc-uE/hqdefault.jpg"
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "Golf: the best irons lesson you’ve ever had (and simplest!)",
+      "summary": "Golf: the best irons lesson you've ever had (and simplest!) Here's my current thoughts on the golf swing and something I've used ...",
+      "source": "Mason Domecq | Golf Coach",
+      "url": "https://www.youtube.com/watch?v=Sasp1_EBylM",
+      "publishedAt": "2026-12-29T16:04:42.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/Sasp1_EBylM/hqdefault.jpg"
     },
     {
       "type": "article",
@@ -64,6 +114,16 @@
     },
     {
       "type": "article",
+      "category": "Trends",
+      "title": "Golf Equipment Trends We Are Seeing Heading Into 2027",
+      "summary": "",
+      "source": "MyGolfSpy",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOay1KYm5GSFlfWlpGb1lUNkVTSjExbmxXdkFzSGxBT3FfcFBEdXZDQ0ozVEVLUk1aUkYzSklCWS1qelNVRldBazE3MUtQM3BZMTdPWVQ0bHY2dGFzaDlwcFdXUnlUcTNhakNtcmZ4MDlVOHhOcUpCbVRXZWdEczMybVBvRHI2cE1senlsRUNMaEZqa3M?oc=5",
+      "publishedAt": "2026-12-29T15:23:58.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "article",
       "category": "Travel",
       "title": "This golf travel bag changed my life as a nomad player forever | Gear",
       "summary": "",
@@ -71,16 +131,6 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ2VGS1dDdW9DaEUyTjZ4QjNUZVpBWWNZbFRQNFVQNjFMdlJzN2I0T3dRNDMtOW1fRWFBVXVIQ0YweHI1N0wzNUhVRHl3UkFWU2d0UTR1cnNYT2ZEcnRidlE4OUZZVGc0ZVdGZWM0ZGVlb2YwUEVkTExXMjRBS1pEVHQxeDJPZw?oc=5",
       "publishedAt": "2026-12-29T15:02:11.000Z",
       "thumbnail": ""
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "Film Your Swing, Get Feedback From a Real PGA Pro",
-      "summary": "Real golf instruction, right from your phone. ⛳ Film your swing at the course, the range or the sim. Tell us what you're struggling ...",
-      "source": "SwingShot App",
-      "url": "https://www.youtube.com/watch?v=-yMaFmw10Xw",
-      "publishedAt": "2026-12-29T14:06:28.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/-yMaFmw10Xw/hqdefault.jpg"
     },
     {
       "type": "article",
@@ -93,44 +143,14 @@
       "thumbnail": ""
     },
     {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "수건 백스윙 아크 드릴 · 구겨 쥐지 말고 길게 | Towel Backswing Drill #golf #골프 #골프레슨 #골프스윙 #golfswing #shorts",
-      "summary": "Towel backswing drill — bunch the towel up and your arc shrinks; stretch it long and taut and the backswing opens into a wide arc ...",
-      "source": "예블버디TV",
-      "url": "https://www.youtube.com/watch?v=WOqtSIpU6cE",
-      "publishedAt": "2026-12-29T11:30:34.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/WOqtSIpU6cE/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "Stress-Free Golf Swing Tips",
-      "summary": "Golf Struggling to enjoy your golf swing? Take a look at this simple, easy-on-the-body approach and see if it suits your game.",
-      "source": "New Era Gadgets",
-      "url": "https://www.youtube.com/watch?v=rz1z5l0z77c",
-      "publishedAt": "2026-12-29T07:40:37.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/rz1z5l0z77c/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "#golf rate my swing and any advice to improve.",
-      "summary": "Trying to get better any tips?",
-      "source": "Mercy For None Golfing",
-      "url": "https://www.youtube.com/watch?v=A9CZjUkNMRQ",
-      "publishedAt": "2026-12-29T07:20:52.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/A9CZjUkNMRQ/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "The Only 2 Driver Checks You Need #golf #golfswing #tips",
-      "summary": "2 driver checks before your next swing: 1. Ball forward, in line with your lead foot. 2. Turn through all the way to the target, then ...",
-      "source": "GolfAura_AI",
-      "url": "https://www.youtube.com/watch?v=q5Cd-RBLe0w",
-      "publishedAt": "2026-12-29T01:00:25.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/q5Cd-RBLe0w/hqdefault.jpg"
+      "type": "article",
+      "category": "Courses",
+      "title": "Creekmoor Golf Club in Raymore, Missouri, USA",
+      "summary": "",
+      "source": "GolfPass",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sXzNPbEVlYXNGYWlaYmxyMGFUTW42Y0dRNFRQRGQ4Q09TSGdsOTZtZEFrQS1qLVRrTlE5ZUxjcDlZQVhDeGxJT0ZNQndMOHpDMmpkTkFkazM0Q3Q2aFZVanY4ekhFNGFnVFQzMVhGc294RWlxTWtiN21oZG9pQQ?oc=5",
+      "publishedAt": "2026-12-29T00:44:20.000Z",
+      "thumbnail": ""
     },
     {
       "type": "article",
@@ -150,6 +170,16 @@
       "source": "GolfPass",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb25QVkJnV0xpMWloRkVHVElkbEZHRnM4NmVXYVNKbVJ4RThpb2VYYXhUbDYxbjVKMGRIY19pWDF0R3NXOVZ6ZnVmdVNQYTJMZE56WmdWaXlpUFp0SFY1T0tuYW5fTl9KNzNyUVdyWmR3cDNIazlfeTQ2TlN1VlprcEl6bEFyd0No?oc=5",
       "publishedAt": "2026-12-28T04:24:47.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "article",
+      "category": "Courses",
+      "title": "27 brand-new golf courses expected to open in 2027",
+      "summary": "",
+      "source": "GolfPass",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU0UyQ1ZabFRjYWhnNXV2RWZ3Ml9vN1JSaUNRLXBuQ2hCc1FXaW9TWE9wbWt6bHM5N1BaNFBpNUN0akYyZ09Gb0VYTWRqU3J6T1J3M2RjM2dRdld1UE9uM2M0cVJzSHo1LU91VVdPeGZNTHJqbTFMckx0LVZfMzBpZHlTOU1yTzNzYzctU1pHbEw2cXdZbHZ5by1kcVQ?oc=5",
+      "publishedAt": "2026-12-28T03:11:27.000Z",
       "thumbnail": ""
     },
     {
@@ -204,16 +234,6 @@
     },
     {
       "type": "article",
-      "category": "Courses",
-      "title": "Jekyll Island Golf Club - Great Dunes Course",
-      "summary": "",
-      "source": "GolfPass",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVkV1elVUYWsxUURXcnNINjFhandOSXYzejhHSlk1WldGWXhHZEp4R1g2NkxlREZHWEFWOWZHdUtGV0kxaE1LbjVNaWFPeXBsYWZHaWE3NHpuck5wNTk0Zjl3RllyWTNZWUlkOUhTM2N1X1NyS3RpendpR0pwZ1U4NWdnWjl1M3hvYmNwS254NEhWLUR1d2xSV1lHTQ?oc=5",
-      "publishedAt": "2026-12-26T22:45:57.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "article",
       "category": "Trends",
       "title": "L.A.B. Golf x NBA putters are now available for pre-order! | Gear",
       "summary": "",
@@ -231,16 +251,6 @@
       "url": "https://www.youtube.com/watch?v=VgiboPypczE",
       "publishedAt": "2026-12-26T19:43:13.000Z",
       "thumbnail": "https://i.ytimg.com/vi/VgiboPypczE/hqdefault.jpg"
-    },
-    {
-      "type": "article",
-      "category": "Swing",
-      "title": "How to unleash serious speed when your most explosive days are behind you | Instruction",
-      "summary": "",
-      "source": "GOLF.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZnF6WC1IVTBkdF92cVZpLU9aOU9FRW5mYkQyVmtoaWNVQ3VkaGlXWHh1MmxuQ1JPWF82RWZkdlNJR0JiSXZUOWJWc1hNY3I1eGF0VEZaNF8tTnRlT3ZsS2t3RE9RYnV5R0dGVFZRRTJkMHhxeXVxREFteWQ3N2lZSXlKYUx5ZkQxQUVJczR2cmo?oc=5",
-      "publishedAt": "2026-12-26T19:36:06.000Z",
-      "thumbnail": ""
     },
     {
       "type": "article",
@@ -290,16 +300,6 @@
       "source": "Golfweek",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV0RwVUNTMVU5ai1aLVQzNUFNQlIzRDRGWHptT1RPLU1sazdPS0JiSDZ3YXYtTHFOenN5b1BDX1Vfb2hpS1UtLUJFRTF3aVJSWERveXA5cVBzemc2X29lTXZUUzJCWG5maWZMMm5JWTBnNkJlSHBiTl9ROUl3amYwWFFiNmFQS05ldEc4TC1PY2xEb2l1eE1RcFRpZWZ4RmtoUVhsVm55dnpPTlBnYktmRGIzNFpXeEprblVQeGwtVnFtSXNpYmZR?oc=5",
       "publishedAt": "2026-12-25T16:01:00.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "article",
-      "category": "Trends",
-      "title": "Play better golf in 2027: Don’t make these equipment mistakes",
-      "summary": "",
-      "source": "GOLF.com",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BdFYxVkNMMDBJTFpiRE5lMVNUQWNWQUZvaWtYTG55cHpib1dURTRkNDRhTTRPc3g3RkdQTV9KLXQ4QW10WXE2UE44ZWc3R2dvdHZWRy1VNk0yV0lkaDI3LUVQWmVxdw?oc=5",
-      "publishedAt": "2026-12-25T15:57:48.000Z",
       "thumbnail": ""
     }
   ]
