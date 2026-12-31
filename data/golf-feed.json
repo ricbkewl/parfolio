@@ -1,36 +1,96 @@
 {
-  "generatedAt": "2026-12-30T20:17:00.300Z",
+  "generatedAt": "2026-12-31T07:59:28.049Z",
   "youtubeEnabled": true,
   "items": [
     {
       "type": "video",
       "category": "Tips & Tricks",
-      "title": "Putts spinning out of the hole? #golf #golftips #putting #shorts",
-      "summary": "Putts spinning out of the hole? If that's you, you're probably putting too hard. Fast putts can catch the edge and spin out. Take a ...",
-      "source": "Divot Golf",
-      "url": "https://www.youtube.com/watch?v=oWHtsLueJX0",
-      "publishedAt": "2026-12-30T20:00:23.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/oWHtsLueJX0/hqdefault.jpg"
+      "title": "Stick Your Pitch Shots: 3 Pro Keys for Soft Wedges #golf #shorts",
+      "summary": "Stick Your Pitch Shots: 3 Pro Keys for Soft Wedges. A quick 30-second golf lesson from a tour-level pro. - Number one: ball in the ...",
+      "source": "Golf Lessons Channel",
+      "url": "https://www.youtube.com/watch?v=2ei7nqv2nVA",
+      "publishedAt": "2026-12-31T07:01:58.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/2ei7nqv2nVA/hqdefault.jpg"
     },
     {
       "type": "video",
       "category": "Tips & Tricks",
-      "title": "Using Eagle Golf to break down my swing and make my practice sessions more productive! ⛳️🦅",
+      "title": "Build a Simple Golf Grip in 30 Seconds (Beginner Tip)",
+      "summary": "Your grip is the only thing touching the club. Here's a simple beginner grip based on PGA of America instruction. 1. Start with your ...",
+      "source": "Golf Basics Daily",
+      "url": "https://www.youtube.com/watch?v=Np6owkTIzWo",
+      "publishedAt": "2026-12-31T04:38:51.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/Np6owkTIzWo/hqdefault.jpg"
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "Rory McIlroy | How Shoulder Turn Influences the Hand Path",
+      "summary": "You can probably get the club on a good swing plane during your practice swing. But as soon as there's a ball in front of you, you ...",
+      "source": "golfskool",
+      "url": "https://www.youtube.com/watch?v=Etw70CPsJpw",
+      "publishedAt": "2026-12-31T01:53:57.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/Etw70CPsJpw/hqdefault.jpg"
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "Why You Pull and Slice: Amateur vs Pro Downswing",
+      "summary": "You pull one shot and slice the next. Both come from the same swing. When your shoulders start the downswing, the club goes ...",
+      "source": "golfmix",
+      "url": "https://www.youtube.com/watch?v=V0ys-xy63ws",
+      "publishedAt": "2026-12-31T01:49:50.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/V0ys-xy63ws/hqdefault.jpg"
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "Chipping yips got you flinching?",
+      "summary": "Chipping yips got you flinching? Check your grip pressure. Squeeze too tight and the club can't release. Keep it constant ...",
+      "source": "Rob Boldt",
+      "url": "https://www.youtube.com/watch?v=HU_uljsDWI0",
+      "publishedAt": "2026-12-31T01:45:37.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/HU_uljsDWI0/hqdefault.jpg"
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "Lost Golf Distance With Age? Try Fast Hands and Constant Body Rotation",
+      "summary": "Have you lost golf distance as you've gotten older? Craig Jones explains how inefficient golf swing mechanics can contribute to ...",
+      "source": "Face First Golf",
+      "url": "https://www.youtube.com/watch?v=Hz_Tz67Vy2w",
+      "publishedAt": "2026-12-31T01:00:42.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/Hz_Tz67Vy2w/hqdefault.jpg"
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "How to Improve Golf Swing Tempo and Sequencing",
+      "summary": "Does your golf swing feel rushed or out of sequence? Lag Shot is a weighted, flexible golf swing trainer designed to help you feel ...",
+      "source": "Lag Shot Golf",
+      "url": "https://www.youtube.com/watch?v=HPNPS0E7Kso",
+      "publishedAt": "2026-12-31T01:00:41.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/HPNPS0E7Kso/hqdefault.jpg"
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "Golf Swing Feel Drill: Build Speed Without Overthinking",
+      "summary": "Trying to add speed by thinking about positions usually backfires — the more you think, the slower and tighter you swing. Speed ...",
+      "source": "Mikey Golf, PGA",
+      "url": "https://www.youtube.com/watch?v=zRc2zXLL8ck",
+      "publishedAt": "2026-12-30T21:04:39.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/zRc2zXLL8ck/hqdefault.jpg"
+    },
+    {
+      "type": "article",
+      "category": "Courses",
+      "title": "Golf courses closed in 2026: AI data centers, housing developments, historic layouts lost",
       "summary": "",
-      "source": "Emma Braun | Golf",
-      "url": "https://www.youtube.com/watch?v=0G3GFjMUOTQ",
-      "publishedAt": "2026-12-30T19:40:24.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/0G3GFjMUOTQ/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "Comment FREE and I’ll send you a free swing analysis that shows why you hit fat and thin shots",
-      "summary": "Comment FREE and I'll send you a free swing analysis that shows why you hit fat and thin shots. The clubhead gets past your ...",
-      "source": "Keith Morgan Golf",
-      "url": "https://www.youtube.com/watch?v=7f8Pu7rMaxg",
-      "publishedAt": "2026-12-30T19:07:21.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/7f8Pu7rMaxg/hqdefault.jpg"
+      "source": "Golfweek",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd3d4b29WalpfMk9JZXJCRFZ3TE1OdGRKNDY2eE81OVo4WVVDTjFtTmRxOWtqLVNoZEtwQWNLX3JXODctSU50N0lZVTNtcy1RMUlpMElobEl4YzlmSVRfNnlUNlA3YUltamxwVTNGLVlZYWQ0RnRXbml0bEVjUDM1X2pveUtLMEduclFvRzlGZGE2RlpxcDl4elBZMExuYmVGak9qLXRJZlNNb2o3amNsUlVwTXRiNk5SNlJ4SlZ2OXNFYkJLNl9rZE9JcWY2QzA5TUhUTw?oc=5",
+      "publishedAt": "2026-12-30T19:11:00.000Z",
+      "thumbnail": ""
     },
     {
       "type": "video",
@@ -53,14 +113,14 @@
       "thumbnail": "https://i.ytimg.com/vi/E8lS30u7QLk/hqdefault.jpg"
     },
     {
-      "type": "article",
-      "category": "Courses",
-      "title": "Golf courses closed in 2026: AI data centers, housing developments, historic layouts lost",
-      "summary": "",
-      "source": "Golfweek",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd3d4b29WalpfMk9JZXJCRFZ3TE1OdGRKNDY2eE81OVo4WVVDTjFtTmRxOWtqLVNoZEtwQWNLX3JXODctSU50N0lZVTNtcy1RMUlpMElobEl4YzlmSVRfNnlUNlA3YUltamxwVTNGLVlZYWQ0RnRXbml0bEVjUDM1X2pveUtLMEduclFvRzlGZGE2RlpxcDl4elBZMExuYmVGak9qLXRJZlNNb2o3amNsUlVwTXRiNk5SNlJ4SlZ2OXNFYkJLNl9rZE9JcWY2QzA5TUhUTw?oc=5",
-      "publishedAt": "2026-12-30T18:00:00.000Z",
-      "thumbnail": ""
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "Can't Clear Your Hips?",
+      "summary": "Get your free Full Swing Cheat Sheet here go.coachcarolingolf.com/swing-cheat-sheet?utm_source=x&utm_medium=post ...",
+      "source": "Golf with Coach Carolin",
+      "url": "https://www.youtube.com/watch?v=7MsWRKqipIU",
+      "publishedAt": "2026-12-30T17:30:14.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/7MsWRKqipIU/hqdefault.jpg"
     },
     {
       "type": "article",
@@ -71,26 +131,6 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSEdZLUhwalVOb0ozbGltMHRSbFlZNnc2aXFFT2Fya1NkZXlQbkk5ckpVUGRkb2lDeVU0eHVJOHg2Z0x6Wk1mbFZTaGZoS3JJWEZnMm5BNlh1VzU4N1hwdFRzTUF0X0FTOU5wRzIzSlFYNEtYc01XazVyOEd3YlhCMmxkRDZycDZkeDZOSUE5YzRja0NmNDk0S1phX09Ha0d0MGdCOGl3SFBlVHBKVTVBTWljODl1VXFxTEVMc2hLRVFNOHZYQkItWTdUR2g?oc=5",
       "publishedAt": "2026-12-30T16:49:00.000Z",
       "thumbnail": ""
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "Keep Your Head Still Golf Tip #golf #shorts",
-      "summary": "Does your head move during your swing? Try this tip: keep it steady and see how your contact feels. 5 slow swings, then tell us ...",
-      "source": "robinson hidalgo",
-      "url": "https://www.youtube.com/watch?v=YLRdQmx3VFk",
-      "publishedAt": "2026-12-30T16:30:02.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/YLRdQmx3VFk/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "Stop Playing the Ball Too Far Back | Golf Iron Setup Tips",
-      "summary": "Are you playing your irons too far back in your stance? Mike Fay explains why using your upper body instead of your feet as a ball ...",
-      "source": "Mike Fay Golf",
-      "url": "https://www.youtube.com/watch?v=cv6Maz3Tz-M",
-      "publishedAt": "2026-12-30T15:59:02.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/cv6Maz3Tz-M/hqdefault.jpg"
     },
     {
       "type": "article",
@@ -131,16 +171,6 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUDVCNmZvUU94OUx1emQxblRXbVBxcGo2SzhtWG9JX1A3aU9JMF9PWEl1cEtPQlRuTmM3bEsyUUlZMlVrVjZoMGU1REZWcFJvSjdTUHBXOWNWYVNpR3dabTVrVmFuclpZS1hNcjN5MlByT0t6elNXclFaa3NFb0dGSF9tZjhFa1VDTHIwWlJUOFFlaFl5LVQydnQyR0ZwRU9rZGtnRDYyRThZendFd1Z1NERLVURaZFB4?oc=5",
       "publishedAt": "2026-12-30T12:54:04.000Z",
       "thumbnail": ""
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "Always do this before every swing | Golf tip",
-      "summary": "Always do this before every swing: take a slow breath, one slow practice swing, then set your feet and grip. Try it before each shot ...",
-      "source": "robinson hidalgo",
-      "url": "https://www.youtube.com/watch?v=SxExqTAl6nQ",
-      "publishedAt": "2026-12-30T11:00:13.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/SxExqTAl6nQ/hqdefault.jpg"
     },
     {
       "type": "article",
@@ -190,16 +220,6 @@
       "source": "GOLF.com",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ2VGS1dDdW9DaEUyTjZ4QjNUZVpBWWNZbFRQNFVQNjFMdlJzN2I0T3dRNDMtOW1fRWFBVXVIQ0YweHI1N0wzNUhVRHl3UkFWU2d0UTR1cnNYT2ZEcnRidlE4OUZZVGc0ZVdGZWM0ZGVlb2YwUEVkTExXMjRBS1pEVHQxeDJPZw?oc=5",
       "publishedAt": "2026-12-29T15:02:11.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "article",
-      "category": "Courses",
-      "title": "Iron Valley Golf Club in Lebanon, Pennsylvania, USA",
-      "summary": "",
-      "source": "GolfPass",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNanQwZXZtNE9XVWJSd0FSTnlLUjRxeWoyamItN2xMbW9IdENfazUxbVdvNjBsWnBYY2RCTGNvMFlPNHFYbGh2SkxIdnYzOXhlZ0F0ckhVOTN3dHc1QWhVU3dMZ1M2T1B5NkRRRm9hWVhnTnJCXzFhUm9RSVJLdjRPTQ?oc=5",
-      "publishedAt": "2026-12-29T11:32:43.000Z",
       "thumbnail": ""
     },
     {
@@ -280,26 +300,6 @@
       "source": "GOLF.com",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkS3JrMl9LREpxSE9ZbGM0dDZsSFlqbDIxb1o5N1M3dEdaVmJwd0pKNGVzVzMteVRQRUFuaDB5UjFoRkJjOVNSMFpHMF9NdHd2UkhsN2JRMjI5bG5mYURVYUFZa1NTc3VEenRrRy1GeG9ZQVZVWkhrcTExWFlmQQ?oc=5",
       "publishedAt": "2026-12-26T20:47:49.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "Brad Faxon's First Putting Lesson With Brooks Koepka | 5 Clubs",
-      "summary": "\"Why are you taking so much longer over a putt than you are over a chip shot?\" Brad Faxon joins Gary Williams to explain how he ...",
-      "source": "5 Clubs",
-      "url": "https://www.youtube.com/watch?v=VgiboPypczE",
-      "publishedAt": "2026-12-26T19:43:13.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/VgiboPypczE/hqdefault.jpg"
-    },
-    {
-      "type": "article",
-      "category": "Swing",
-      "title": "Golfweek's most-viewed instruction posts of 2026: Averee teaches you to hit longer drives and save strokes",
-      "summary": "",
-      "source": "Golfweek",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSDN3cVRZN3hFblpTZ3ByTWFSS3J6UDdSUDBSU1RwdDlMeEotVW5fVGhON2R2VEJKVmNZSEJTb21xdWl4TDlSd3gtQm9qX3Y2ZVdvTlducGlVa3BIa1ZDcjVMWk1rRTYybEJMSzA5VTZUV0VHb3BDbDVWMy0wMGdETWticldoazZYQTBrcXNTWHVfWmpRUnUycVhUVVk0QjNxTF9fNXU1cnpiQ3dwZWpDLUlsMDBnaFU?oc=5",
-      "publishedAt": "2026-12-26T19:00:00.000Z",
       "thumbnail": ""
     }
   ]
