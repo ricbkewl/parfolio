@@ -1,36 +1,26 @@
 {
-  "generatedAt": "2026-12-31T20:34:32.591Z",
+  "generatedAt": "2027-01-01T08:29:07.823Z",
   "youtubeEnabled": true,
   "items": [
     {
       "type": "video",
       "category": "Tips & Tricks",
-      "title": "Golf Course Drink Ordering With Tips and 21+ Check | TeePilot",
-      "summary": "Two drinks, a tip, and twenty-four seventy-eight goes to the front desk. TeePilot guests order from the QR sign at their hole, then ...",
-      "source": "Launch Automation Ai",
-      "url": "https://www.youtube.com/watch?v=frvv3PfMWU4",
-      "publishedAt": "2026-12-31T19:58:37.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/frvv3PfMWU4/hqdefault.jpg"
+      "title": "Have you tried this two golf tee drill yet?",
+      "summary": "Have you tried this Golf T drill yet? I'm assuming it's the hit of the ball Square but I don't like it because the golf swing is a circle ...",
+      "source": "Tom Gillis Golf Instruction",
+      "url": "https://www.youtube.com/watch?v=l7AB9y6x7ME",
+      "publishedAt": "2027-01-01T01:43:26.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/l7AB9y6x7ME/hqdefault.jpg"
     },
     {
       "type": "video",
       "category": "Tips & Tricks",
-      "title": "Comment FREE and I’ll send you a free swing analysis that shows you what’s sending your club over",
-      "summary": "Comment FREE and I'll send you a free swing analysis that shows you what's sending your club over the top. If you start the ...",
-      "source": "Keith Morgan Golf",
-      "url": "https://www.youtube.com/watch?v=bx7DRdfuu5M",
-      "publishedAt": "2026-12-31T19:07:04.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/bx7DRdfuu5M/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "Push and Pull Forces During The Swing! #golf #golfshorts #golftips #golfswing #golfing #golfgear",
-      "summary": "",
-      "source": "Golfnaut Diaries",
-      "url": "https://www.youtube.com/watch?v=e4HeY_sF5JY",
-      "publishedAt": "2026-12-31T19:02:12.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/e4HeY_sF5JY/hqdefault.jpg"
+      "title": "Are You Making This Massive Mistake? FIX IT NOW!",
+      "summary": "Need Golf Tips to help your Golf Scores? Have you ever played a golf hole that seems impossible to navigate? You hit one bad ...",
+      "source": "Golf Reboot",
+      "url": "https://www.youtube.com/watch?v=hu1jk7-5NG0",
+      "publishedAt": "2026-12-31T22:00:38.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/hu1jk7-5NG0/hqdefault.jpg"
     },
     {
       "type": "video",
@@ -45,42 +35,22 @@
     {
       "type": "video",
       "category": "Tips & Tricks",
-      "title": "Think Your Clubface Is Square? Try This Simple Trick #GolfTips #Alignment #BeginnerGolf",
-      "summary": "Think Your Clubface Is Square? Try This Simple Trick #GolfTips #Alignment #BeginnerGolf.",
-      "source": "The Dan Evans Show",
-      "url": "https://www.youtube.com/watch?v=lspW6HbZvqE",
-      "publishedAt": "2026-12-31T17:06:36.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/lspW6HbZvqE/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "The Moon Golf Shot That Went \"Miles and Miles\"",
-      "summary": "Alan Shepard hit two golf balls on the Moon during Apollo 14, on 6 February 1971. He fixed a six iron head to the handle of a ...",
-      "source": "Where the Footage Ends",
-      "url": "https://www.youtube.com/watch?v=kvm4r5AhImw",
-      "publishedAt": "2026-12-31T17:00:29.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/kvm4r5AhImw/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "A 19 handicap and a +3 need this putt to break 40",
-      "summary": "A 19 handicap and a +3, one ball, alternate shot. Nine holes came down to this putt for 39. With Devon New guest and a new ...",
-      "source": "Cooper Hausfeld",
-      "url": "https://www.youtube.com/watch?v=nZ4yL3NVkQw",
-      "publishedAt": "2026-12-31T17:00:11.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/nZ4yL3NVkQw/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
       "title": "AMG tip unlocks 100 MPH 7iron - feels like Davis Love III #golf #golfswing #golfcomeback #golftips",
       "summary": "Normally my 7-iron clubhead speed cruises right around 90–91 mph. After 20 years away from competitive golf, I am looking to ...",
       "source": "Brent Wanner Golf",
       "url": "https://www.youtube.com/watch?v=Vzbhc9Y70Mo",
       "publishedAt": "2026-12-31T16:00:31.000Z",
       "thumbnail": "https://i.ytimg.com/vi/Vzbhc9Y70Mo/hqdefault.jpg"
+    },
+    {
+      "type": "article",
+      "category": "Courses",
+      "title": "Historic Augusta golf course could be bulldozed for hundreds of new homes",
+      "summary": "",
+      "source": "Golfweek",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRGZYTS1nZE5NOTRoZzlNVEZyQXhLSXh3STVrV1lVQml2VWlvMkNtMTRhLWx1cmozenNjbDVmWmZnSWxhb1gwbzJNSU1SV2VHSy1ocjJJU3dyZEJiVERFUTFrOEtISktHWUdQdE1SOEdMS1BjTVBadjhaUmhQVkdzY1AzSXl2QmVLekRnLWJPbTU3MWtjUWI2VVZTcmNuMFA3WGp1NzlLSzBFNGdnb3lUdWVJQW9jbVhfQnNwOXVQMDZmMlZfYWRTOG5iNmhTZlllQkd3cGtB?oc=5",
+      "publishedAt": "2026-12-31T15:01:00.000Z",
+      "thumbnail": ""
     },
     {
       "type": "video",
@@ -133,73 +103,13 @@
       "thumbnail": "https://i.ytimg.com/vi/pOgd4uDXpwU/hqdefault.jpg"
     },
     {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "Stick Your Pitch Shots: 3 Pro Keys for Soft Wedges #golf #shorts",
-      "summary": "Stick Your Pitch Shots: 3 Pro Keys for Soft Wedges. A quick 30-second golf lesson from a tour-level pro. - Number one: ball in the ...",
-      "source": "Golf Lessons Channel",
-      "url": "https://www.youtube.com/watch?v=2ei7nqv2nVA",
-      "publishedAt": "2026-12-31T07:01:58.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/2ei7nqv2nVA/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "Build a Simple Golf Grip in 30 Seconds (Beginner Tip)",
-      "summary": "Your grip is the only thing touching the club. Here's a simple beginner grip based on PGA of America instruction. 1. Start with your ...",
-      "source": "Golf Basics Daily",
-      "url": "https://www.youtube.com/watch?v=Np6owkTIzWo",
-      "publishedAt": "2026-12-31T04:38:51.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/Np6owkTIzWo/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "Chipping yips got you flinching?",
-      "summary": "Chipping yips got you flinching? Check your grip pressure. Squeeze too tight and the club can't release. Keep it constant ...",
-      "source": "Rob Boldt",
-      "url": "https://www.youtube.com/watch?v=HU_uljsDWI0",
-      "publishedAt": "2026-12-31T01:45:37.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/HU_uljsDWI0/hqdefault.jpg"
-    },
-    {
       "type": "article",
-      "category": "Travel",
+      "category": "Courses",
       "title": "Legends Golf Resort - Moorland Course in Myrtle Beach, South Carolina, USA",
       "summary": "",
       "source": "GolfPass",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY01ETTVUZGtQTC1MZldfMDU4dnpxSndrY1ZKbWVwekNZbjBHRTVzXzdqczNUei1sMW5YcmJHd2NCMzRyRF9KVjA2MTV5UWNiN2lPZ0QtNlE2d2ZJT1NjdV9ZRFkxcFJ4MUoxQzhMMFprVHpZRUFaTFZweVd4Mk5pdnVVdi1KNHlxSTBqZ1B4LUw4M2c?oc=5",
       "publishedAt": "2026-12-31T01:27:41.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "article",
-      "category": "Courses",
-      "title": "Golf courses lost in 2026: AI data centers, housing and more",
-      "summary": "",
-      "source": "Golfweek",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd3d4b29WalpfMk9JZXJCRFZ3TE1OdGRKNDY2eE81OVo4WVVDTjFtTmRxOWtqLVNoZEtwQWNLX3JXODctSU50N0lZVTNtcy1RMUlpMElobEl4YzlmSVRfNnlUNlA3YUltamxwVTNGLVlZYWQ0RnRXbml0bEVjUDM1X2pveUtLMEduclFvRzlGZGE2RlpxcDl4elBZMExuYmVGak9qLXRJZlNNb2o3amNsUlVwTXRiNk5SNlJ4SlZ2OXNFYkJLNl9rZE9JcWY2QzA5TUhUTw?oc=5",
-      "publishedAt": "2026-12-30T19:11:00.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "article",
-      "category": "Courses",
-      "title": "PGA Tour player ranks every golf course on Tour — and he doesn't hold back",
-      "summary": "",
-      "source": "Golfweek",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSEdZLUhwalVOb0ozbGltMHRSbFlZNnc2aXFFT2Fya1NkZXlQbkk5ckpVUGRkb2lDeVU0eHVJOHg2Z0x6Wk1mbFZTaGZoS3JJWEZnMm5BNlh1VzU4N1hwdFRzTUF0X0FTOU5wRzIzSlFYNEtYc01XazVyOEd3YlhCMmxkRDZycDZkeDZOSUE5YzRja0NmNDk0S1phX09Ha0d0MGdCOGl3SFBlVHBKVTVBTWljODl1VXFxTEVMc2hLRVFNOHZYQkItWTdUR2g?oc=5",
-      "publishedAt": "2026-12-30T16:51:45.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "article",
-      "category": "Swing",
-      "title": "The 4 90s Drill",
-      "summary": "",
-      "source": "GolfPass",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BYXZzTmVuUHhPVTEwTUZJWm5Mc3ljSV93bzQ5enVBNk5RRWljQ2tEdTdSN3JzUFJQaVR1VWxXUFV4OE5TMV84TEJkNU12Yk9sYjc1TVVwVEtnREd5TjFjcVV3YVhaMGh5NTJRVjFLd0U?oc=5",
-      "publishedAt": "2026-12-30T15:40:53.000Z",
       "thumbnail": ""
     },
     {
@@ -220,16 +130,6 @@
       "source": "MyGolfSpy",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUDVCNmZvUU94OUx1emQxblRXbVBxcGo2SzhtWG9JX1A3aU9JMF9PWEl1cEtPQlRuTmM3bEsyUUlZMlVrVjZoMGU1REZWcFJvSjdTUHBXOWNWYVNpR3dabTVrVmFuclpZS1hNcjN5MlByT0t6elNXclFaa3NFb0dGSF9tZjhFa1VDTHIwWlJUOFFlaFl5LVQydnQyR0ZwRU9rZGtnRDYyRThZendFd1Z1NERLVURaZFB4?oc=5",
       "publishedAt": "2026-12-30T12:54:04.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "article",
-      "category": "Courses",
-      "title": "Mercer Oaks Golf Course - West Course in Princeton Junction, New Jersey, USA",
-      "summary": "",
-      "source": "GolfPass",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUU5tbDdrN3JCTnJjSkJnQW1uTmdxYUNUMzE4c0l0N0NxSVhwbTFLUU5BSlRSTWlzSVR0SkpZOXRzcVdFY3NzRVdzMlNqa2lHVjFlWjZPUE1Uc19OWFpNMENZak1VQnVNbGUwZGd2MG1QZXpoRk5hbFpqUGRlYjJwYmo4QldTSGFjS3Y0UlF1MUhxMlU?oc=5",
-      "publishedAt": "2026-12-30T04:25:28.000Z",
       "thumbnail": ""
     },
     {
@@ -264,7 +164,7 @@
     },
     {
       "type": "article",
-      "category": "Travel",
+      "category": "Trends",
       "title": "This golf travel bag changed my life as a nomad player forever | Gear",
       "summary": "",
       "source": "GOLF.com",
@@ -295,11 +195,111 @@
     {
       "type": "article",
       "category": "Courses",
-      "title": "Reston National Golf Course",
+      "title": "27 brand-new golf courses expected to open in 2027",
       "summary": "",
       "source": "GolfPass",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb25QVkJnV0xpMWloRkVHVElkbEZHRnM4NmVXYVNKbVJ4RThpb2VYYXhUbDYxbjVKMGRIY19pWDF0R3NXOVZ6ZnVmdVNQYTJMZE56WmdWaXlpUFp0SFY1T0tuYW5fTl9KNzNyUVdyWmR3cDNIazlfeTQ2TlN1VlprcEl6bEFyd0No?oc=5",
-      "publishedAt": "2026-12-28T04:24:47.000Z",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU0UyQ1ZabFRjYWhnNXV2RWZ3Ml9vN1JSaUNRLXBuQ2hCc1FXaW9TWE9wbWt6bHM5N1BaNFBpNUN0akYyZ09Gb0VYTWRqU3J6T1J3M2RjM2dRdld1UE9uM2M0cVJzSHo1LU91VVdPeGZNTHJqbTFMckx0LVZfMzBpZHlTOU1yTzNzYzctU1pHbEw2cXdZbHZ5by1kcVQ?oc=5",
+      "publishedAt": "2026-12-28T03:11:27.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "article",
+      "category": "Trends",
+      "title": "Worth It Used? Titleist GT2 Driver at $370",
+      "summary": "",
+      "source": "MyGolfSpy",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNkdLRjdzSEc2d1gxNWluUFI1amZuemplc0pYRHVUUmN2VzQtSnVNSWZhYkhzRmN4SDhZdXJzOXNyWDNpV1k0TkdnVmJYdGxYRjNxNWI4MXNiRzZ5RWVKTGdoS3ViZDBnX1N0OEMyYWZnczFvX2FObC1xQmxTRjV1NjlB?oc=5",
+      "publishedAt": "2026-12-27T14:38:49.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "article",
+      "category": "Courses",
+      "title": "My 2 favorite courses of 2026 are one road (and about $85k) apart",
+      "summary": "",
+      "source": "GOLF.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WMzRyYnduRGYtaW01TXo4NVlkOU9Ia0lmZzFqYjRnTnJ4MUt5V1lHRU9MX1BvOVo5WmRjN3pRMVRrSDFKNFdBRG5Ld1FFQUltTGpuOXJGRDRUVTR5ZzkzMGVnLUtUbW1EYVk0V2FhWGlISFRf?oc=5",
+      "publishedAt": "2026-12-27T14:19:49.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "article",
+      "category": "Courses",
+      "title": "The 10 Hardest Courses On The PGA Tour In 2026",
+      "summary": "",
+      "source": "Golf Monthly",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQclFqbDVvdG44Y0o5cnBtWnRrU3oyMDlweG9wNlh6Mk54dzdfal93TlA0Y29PUld4WVpwVmFfNk1pOGx3T0RQSmxtajlrNnFXUlVienBiamQ4QldyUU5IcDItUDV4WV9nUFdYT2tYaEVudTA?oc=5",
+      "publishedAt": "2026-12-27T12:00:00.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "article",
+      "category": "Trends",
+      "title": "L.A.B. Golf x NBA putters are now available for pre-order! | Gear",
+      "summary": "",
+      "source": "GOLF.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkS3JrMl9LREpxSE9ZbGM0dDZsSFlqbDIxb1o5N1M3dEdaVmJwd0pKNGVzVzMteVRQRUFuaDB5UjFoRkJjOVNSMFpHMF9NdHd2UkhsN2JRMjI5bG5mYURVYUFZa1NTc3VEenRrRy1GeG9ZQVZVWkhrcTExWFlmQQ?oc=5",
+      "publishedAt": "2026-12-26T20:47:49.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "Brad Faxon's First Putting Lesson With Brooks Koepka | 5 Clubs",
+      "summary": "\"Why are you taking so much longer over a putt than you are over a chip shot?\" Brad Faxon joins Gary Williams to explain how he ...",
+      "source": "5 Clubs",
+      "url": "https://www.youtube.com/watch?v=VgiboPypczE",
+      "publishedAt": "2026-12-26T19:43:13.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/VgiboPypczE/hqdefault.jpg"
+    },
+    {
+      "type": "article",
+      "category": "Swing",
+      "title": "Golfweek's most-viewed instruction posts of 2026: Averee teaches you to hit longer drives and save strokes",
+      "summary": "",
+      "source": "Golfweek",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSDN3cVRZN3hFblpTZ3ByTWFSS3J6UDdSUDBSU1RwdDlMeEotVW5fVGhON2R2VEJKVmNZSEJTb21xdWl4TDlSd3gtQm9qX3Y2ZVdvTlducGlVa3BIa1ZDcjVMWk1rRTYybEJMSzA5VTZUV0VHb3BDbDVWMy0wMGdETWticldoazZYQTBrcXNTWHVfWmpRUnUycVhUVVk0QjNxTF9fNXU1cnpiQ3dwZWpDLUlsMDBnaFU?oc=5",
+      "publishedAt": "2026-12-26T19:00:00.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "article",
+      "category": "Swing",
+      "title": "Golfweek video instruction: Tips when the ball is above or below feet",
+      "summary": "",
+      "source": "Golfweek",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYW51OHE5ZTJHcEIxMGY1dnFJdEVDMDRfTHhfdEh1cEFENHIzUjluYXdQbVlLQjhzMmtGbXZjeTAwRWZsQnNQNGNMNGJsbVM2Yk1jeDdqZUtJb3VQTWhMeHZXVmVLVF9WVndpSWFpQ19QWTVubHpFVnNaVHNwbHE5c3UwRFQ4SENOSVhoM2RfZVRHaHlkTG9FQm9QbGpWNFdvZHpmNU5SSTlxSEhjNzNsbkJKY0xJTjJJdG1ueFNXWHZWWDlJU1J6VWUxQXhvNkJGQU8tdVJjMA?oc=5",
+      "publishedAt": "2026-12-26T17:00:00.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "article",
+      "category": "Courses",
+      "title": "Golfweek's most-read course stories of 2026: Tiger Woods, historic golf course closures and more",
+      "summary": "",
+      "source": "Golfweek",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVlpmSGdvSkMtSF9CY1ZUMlczaWZJcVJrWWIxTHMtbWh2cmtNTWdmaGRLcnRkdnA0OERkZHhqV05lV2tKd25BUDFGNF9NblZuZUxpVldxR2xNMW5pOGthcUtjc3lLNFU2WFVJTjZXZWh5cGY3dkxpc0REclRGVFU5NUZmZTdQWjFuWGpESVJhNTN0cFJDZmRabUdlUFJUd0VRQjJzRUpxN1U1eVlRdVUzTHctNGYyRVdTOEFFbnAwUm9WUktwZHVSb01jLVh4V21zV0o0bHBzU1A0eU0?oc=5",
+      "publishedAt": "2026-12-25T22:00:53.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "article",
+      "category": "Trends",
+      "title": "Play better golf in 2027: Don’t make these equipment mistakes",
+      "summary": "",
+      "source": "GOLF.com",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BdFYxVkNMMDBJTFpiRE5lMVNUQWNWQUZvaWtYTG55cHpib1dURTRkNDRhTTRPc3g3RkdQTV9KLXQ4QW10WXE2UE44ZWc3R2dvdHZWRy1VNk0yV0lkaDI3LUVQWmVxdw?oc=5",
+      "publishedAt": "2026-12-25T15:57:48.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "article",
+      "category": "Trends",
+      "title": "MyGolfSpy Wrapped: The Biggest Numbers From Our 2026 Golf Equipment Testing",
+      "summary": "",
+      "source": "MyGolfSpy",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdG43YmF0eGo4T1NuY2hLX25CMmlLMWtfcW5FbnlObm1iZmpYY2liTS0yNDgtOWJULTZObVVOSUptNHN6YTVJLXJ4SHVQdGFnelN1NjZBd3RJMmRFMU92ZUhMZVRMV1JBM3JmVWVILTR4TUMyeEs2UmtjX1lDWFhhOW9wRWZ3b1d3TlJ3NHYwMmJGdzJiU0FsRkRFYmQzSWZCRHRSTnplakE3QnZzbHh3?oc=5",
+      "publishedAt": "2026-12-25T15:23:23.000Z",
       "thumbnail": ""
     }
   ]
