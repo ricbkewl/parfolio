@@ -1,7 +1,47 @@
 {
-  "generatedAt": "2027-01-01T20:53:35.763Z",
+  "generatedAt": "2027-01-02T07:47:54.321Z",
   "youtubeEnabled": true,
   "items": [
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "Golf Backswing Fix: Build the L Shape With Your Arms and Club at Halfway",
+      "summary": "This lesson walks through four mechanical swing adjustments in sequence, and step three is the backswing. At the halfway point, ...",
+      "source": "Own My Fashion",
+      "url": "https://www.youtube.com/watch?v=cxi0fkNy55c",
+      "publishedAt": "2027-01-02T06:00:33.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/cxi0fkNy55c/hqdefault.jpg"
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "Nine-iron flying way too far out of the rough? #golf #golftips #golfer #shorts",
+      "summary": "Nine-iron flying way too far out of the rough? If that's you, grass might be getting between the club and the ball. That can take spin ...",
+      "source": "Divot Golf",
+      "url": "https://www.youtube.com/watch?v=T5hMYOWrLiI",
+      "publishedAt": "2027-01-02T02:00:33.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/T5hMYOWrLiI/hqdefault.jpg"
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "How to Create More Lag in Your Golf Swing",
+      "summary": "Got LAG? Here's what you need to understand. ⛳ Lag isn't just about holding wrist angles. It's about timing, tempo, and proper ...",
+      "source": "Lag Shot Golf",
+      "url": "https://www.youtube.com/watch?v=vqTDCPJUlH8",
+      "publishedAt": "2027-01-02T01:00:26.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/vqTDCPJUlH8/hqdefault.jpg"
+    },
+    {
+      "type": "video",
+      "category": "Tips & Tricks",
+      "title": "Why you can't stop slicing #golf #golftips #golfswing",
+      "summary": "Why does a golf ball slice? Seen from above, for a right-handed golfer: 1. The clubface mostly sets where the ball starts. 2.",
+      "source": "GolfAura_AI",
+      "url": "https://www.youtube.com/watch?v=yrs2OnKZf-E",
+      "publishedAt": "2027-01-02T01:00:15.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/yrs2OnKZf-E/hqdefault.jpg"
+    },
     {
       "type": "video",
       "category": "Tips & Tricks",
@@ -13,54 +53,14 @@
       "thumbnail": "https://i.ytimg.com/vi/IZQY0MpnAVo/hqdefault.jpg"
     },
     {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "He Swung SLOWER and Hit It 31 Yards Farther 🤯 #Shorts",
-      "summary": "Two golfers. Same 7-iron. Nearly identical swing speeds. 72.3 mph — 99.1 yards 72.0 mph — 130.5 yards How did the ...",
-      "source": "TRULAG",
-      "url": "https://www.youtube.com/watch?v=113tOIVlZ3g",
-      "publishedAt": "2027-01-01T19:35:41.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/113tOIVlZ3g/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "If you want a test of swing and face control use your 4 iron",
-      "summary": "If you want a test of swing and face control use your 4 iron. The longer the club and the flatter the face of the club the harder it is to ...",
-      "source": "Curtis Hughes GOLF",
-      "url": "https://www.youtube.com/watch?v=3BJZU5DUp6E",
-      "publishedAt": "2027-01-01T19:18:47.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/3BJZU5DUp6E/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "Comment STRIKE and I’ll send you 2 ball striking drills that help you compress every iron",
-      "summary": "Comment STRIKE and I'll send you 2 ball striking drills that help you compress every iron. Your weight hangs back, you stand up ...",
-      "source": "Michael Kanev Golf",
-      "url": "https://www.youtube.com/watch?v=Jy4k7LtM8tA",
-      "publishedAt": "2027-01-01T19:11:42.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/Jy4k7LtM8tA/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "Amazing Golf Swing you need to see | Golf Girl awesome swing | Golf shorts | #golf #shorts",
-      "summary": "Welcome to our golf-centric Golf channel, where we explore the wonderful world of golf! Our channel is dedicated to everything ...",
-      "source": "GOLF Channel Shorts",
-      "url": "https://www.youtube.com/watch?v=kUN4E1wNWgQ",
-      "publishedAt": "2027-01-01T19:00:31.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/kUN4E1wNWgQ/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "Hip and Torso Rotation in the Golf Swing #Shorts",
-      "summary": "Watch how the hips and shoulders turn through impact. A driver study linked faster upper-torso rotation and greater hip–torso ...",
-      "source": "Ben Huang",
-      "url": "https://www.youtube.com/watch?v=189M61oL8fI",
-      "publishedAt": "2027-01-01T18:18:30.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/189M61oL8fI/hqdefault.jpg"
+      "type": "article",
+      "category": "Courses",
+      "title": "Federal panel approves Trump’s controversial D.C. golf course overhaul",
+      "summary": "",
+      "source": "GOLF.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaE1MNUdSTW5YbzlJbi0yamxFUEt5VXMxcVZ4V3FySnR3b0VZdjgzSjRuNjVQTnY1VVN2MklzQXFZUEFMRWdrVkRYREtBaTEwV3VsS1pSTmRqa3BPRnpMTnlDZHVYUEcycnNnTHJkMDBRY29Wd0V4eVJIVExGWGlrRGJhNXk3QQ?oc=5",
+      "publishedAt": "2027-01-01T20:06:53.000Z",
+      "thumbnail": ""
     },
     {
       "type": "video",
@@ -93,44 +93,14 @@
       "thumbnail": ""
     },
     {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "⛳ 3 Essential Tips for a Perfect Golf Swing 완벽하진 않았다....^^;;",
-      "summary": "Unlock the secrets to a more consistent and powerful golf swing with these three professional tips. Whether you are a beginner ...",
-      "source": "시시형제",
-      "url": "https://www.youtube.com/watch?v=1Sp2QXulTz0",
-      "publishedAt": "2027-01-01T14:09:54.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/1Sp2QXulTz0/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "⛳️🎯 **STOP LETTING TROUBLE OFF THE TEE CONTROL YOUR SWING!**",
-      "summary": "STOP LETTING TROUBLE OFF THE TEE CONTROL YOUR SWING!** We've all been there… standing on the tee box with a ...",
-      "source": "Greens & Glory Golf",
-      "url": "https://www.youtube.com/watch?v=A1IUULLc5Ds",
-      "publishedAt": "2027-01-01T13:15:27.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/A1IUULLc5Ds/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "Always do this before every swing | Golf tip",
-      "summary": "Always do this before every swing: take a slow breath, one slow practice swing, then set your feet and grip. Try it before each shot ...",
-      "source": "robinson hidalgo",
-      "url": "https://www.youtube.com/watch?v=RJk1yR_DtHA",
-      "publishedAt": "2027-01-01T11:00:14.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/RJk1yR_DtHA/hqdefault.jpg"
-    },
-    {
-      "type": "video",
-      "category": "Tips & Tricks",
-      "title": "Follow for more tips😂 #golf #havgolf #golfswing",
+      "type": "article",
+      "category": "Trends",
+      "title": "Is Online Club Fitting Worth It? Golfers Who Tried Tell Us",
       "summary": "",
-      "source": "HavGolf",
-      "url": "https://www.youtube.com/watch?v=iR7NeagbwVs",
-      "publishedAt": "2027-01-01T01:43:47.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/iR7NeagbwVs/hqdefault.jpg"
+      "source": "MyGolfSpy",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdjczeGN1MW4wOFpMRzBrN01jakpOVVo2dUg2ZlRUMXBGQXB0bnVNeFpOME5QY2xicVhyTzl3aUFyLVd0WGZrVTZqaHI1UXpVd01jRVg0V1BrOS00QTZPR1NxTXhvTWZLM2tPUldMNDMyYWpVQ1VJOGxVS0J3SXZkSGowTG5IbGtOSEY5VlVya3JrX1dKZ0d4MA?oc=5",
+      "publishedAt": "2027-01-01T14:34:22.000Z",
+      "thumbnail": ""
     },
     {
       "type": "article",
@@ -164,7 +134,7 @@
     },
     {
       "type": "article",
-      "category": "Courses",
+      "category": "Travel",
       "title": "Legends Golf Resort - Moorland Course in Myrtle Beach, South Carolina, USA",
       "summary": "",
       "source": "GolfPass",
@@ -180,6 +150,16 @@
       "source": "GolfPass",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BYXZzTmVuUHhPVTEwTUZJWm5Mc3ljSV93bzQ5enVBNk5RRWljQ2tEdTdSN3JzUFJQaVR1VWxXUFV4OE5TMV84TEJkNU12Yk9sYjc1TVVwVEtnREd5TjFjcVV3YVhaMGh5NTJRVjFLd0U?oc=5",
       "publishedAt": "2026-12-30T15:40:53.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "article",
+      "category": "Short Game",
+      "title": "Rules of Golf Review: While waiting for a group ahead, can I chip a foam ball?",
+      "summary": "",
+      "source": "Golf Digest",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWEMydWNidHdzcGR3SWlnX3pHMHVNT0o1THZtNFE4M09VcHZvcVhYQ2hwMndaUXdnZWE5cDVwd1o3TGVadEEyNHVmOEpMRFhDRUV3V1pjaWJxSzhXOVEtZlZTWFd0djdkN3ZqLXZNc2ZoWXppYndVNkR0emhmV2paMzJJOEtnQURZcGg2dl9WYVg?oc=5",
+      "publishedAt": "2026-12-30T15:18:43.000Z",
       "thumbnail": ""
     },
     {
@@ -230,16 +210,6 @@
       "source": "MyGolfSpy",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOay1KYm5GSFlfWlpGb1lUNkVTSjExbmxXdkFzSGxBT3FfcFBEdXZDQ0ozVEVLUk1aUkYzSklCWS1qelNVRldBazE3MUtQM3BZMTdPWVQ0bHY2dGFzaDlwcFdXUnlUcTNhakNtcmZ4MDlVOHhOcUpCbVRXZWdEczMybVBvRHI2cE1senlsRUNMaEZqa3M?oc=5",
       "publishedAt": "2026-12-29T15:23:58.000Z",
-      "thumbnail": ""
-    },
-    {
-      "type": "article",
-      "category": "Trends",
-      "title": "This golf travel bag changed my life as a nomad player forever | Gear",
-      "summary": "",
-      "source": "GOLF.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ2VGS1dDdW9DaEUyTjZ4QjNUZVpBWWNZbFRQNFVQNjFMdlJzN2I0T3dRNDMtOW1fRWFBVXVIQ0YweHI1N0wzNUhVRHl3UkFWU2d0UTR1cnNYT2ZEcnRidlE4OUZZVGc0ZVdGZWM0ZGVlb2YwUEVkTExXMjRBS1pEVHQxeDJPZw?oc=5",
-      "publishedAt": "2026-12-29T15:02:11.000Z",
       "thumbnail": ""
     },
     {
@@ -301,6 +271,36 @@
       "url": "https://www.youtube.com/watch?v=VgiboPypczE",
       "publishedAt": "2026-12-26T19:43:13.000Z",
       "thumbnail": "https://i.ytimg.com/vi/VgiboPypczE/hqdefault.jpg"
+    },
+    {
+      "type": "article",
+      "category": "Swing",
+      "title": "Golfweek's most-viewed instruction posts of 2026: Averee teaches you to hit longer drives and save strokes",
+      "summary": "",
+      "source": "Golfweek",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSDN3cVRZN3hFblpTZ3ByTWFSS3J6UDdSUDBSU1RwdDlMeEotVW5fVGhON2R2VEJKVmNZSEJTb21xdWl4TDlSd3gtQm9qX3Y2ZVdvTlducGlVa3BIa1ZDcjVMWk1rRTYybEJMSzA5VTZUV0VHb3BDbDVWMy0wMGdETWticldoazZYQTBrcXNTWHVfWmpRUnUycVhUVVk0QjNxTF9fNXU1cnpiQ3dwZWpDLUlsMDBnaFU?oc=5",
+      "publishedAt": "2026-12-26T19:00:00.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "article",
+      "category": "Swing",
+      "title": "Golfweek video instruction: Tips when the ball is above or below feet",
+      "summary": "",
+      "source": "Golfweek",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYW51OHE5ZTJHcEIxMGY1dnFJdEVDMDRfTHhfdEh1cEFENHIzUjluYXdQbVlLQjhzMmtGbXZjeTAwRWZsQnNQNGNMNGJsbVM2Yk1jeDdqZUtJb3VQTWhMeHZXVmVLVF9WVndpSWFpQ19QWTVubHpFVnNaVHNwbHE5c3UwRFQ4SENOSVhoM2RfZVRHaHlkTG9FQm9QbGpWNFdvZHpmNU5SSTlxSEhjNzNsbkJKY0xJTjJJdG1ueFNXWHZWWDlJU1J6VWUxQXhvNkJGQU8tdVJjMA?oc=5",
+      "publishedAt": "2026-12-26T17:00:00.000Z",
+      "thumbnail": ""
+    },
+    {
+      "type": "article",
+      "category": "Courses",
+      "title": "Golfweek's most-read course stories of 2026: Tiger Woods, historic golf course closures and more",
+      "summary": "",
+      "source": "Golfweek",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVlpmSGdvSkMtSF9CY1ZUMlczaWZJcVJrWWIxTHMtbWh2cmtNTWdmaGRLcnRkdnA0OERkZHhqV05lV2tKd25BUDFGNF9NblZuZUxpVldxR2xNMW5pOGthcUtjc3lLNFU2WFVJTjZXZWh5cGY3dkxpc0REclRGVFU5NUZmZTdQWjFuWGpESVJhNTN0cFJDZmRabUdlUFJUd0VRQjJzRUpxN1U1eVlRdVUzTHctNGYyRVdTOEFFbnAwUm9WUktwZHVSb01jLVh4V21zV0o0bHBzU1A0eU0?oc=5",
+      "publishedAt": "2026-12-25T22:00:53.000Z",
+      "thumbnail": ""
     }
   ]
 }
